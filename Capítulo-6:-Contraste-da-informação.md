@@ -8,7 +8,6 @@ conteúdo do capítulo:
   - [Ferramentas de validação](#Ferramentas-de-validação)
 - [Checklist](#Checklist)
 
-
 ## Introdução
 
 A cor apresenta-se nas WCAG 2.1 com duas funções essenciais: 
