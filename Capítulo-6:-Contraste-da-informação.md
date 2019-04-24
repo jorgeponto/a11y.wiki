@@ -144,7 +144,7 @@ http://wave.webaim.org
 <table>
 <caption>Lista de verificação para contraste de informação</caption>
  <tr>
-  <th text-align="left">verifique se:</th>
+  <th align="left">verifique se:</th>
   <th>sim</th>
   <th>não</th>
   <th><abbr title="não aplicável">n.a</abbr></th>
