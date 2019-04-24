@@ -1,1 +1,1 @@
-- [Captítulo 6: Contraste da informação](Capítulo-6:-Contraste-da-informação)
+- [Captítulo 6: Contraste da informação](Cap%C3%ADtulo-6:-Contraste-da-informação)
