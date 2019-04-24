@@ -31,39 +31,42 @@ O presente manual destina-se principalmente às entidades que estão obrigadas a
 
 ## A metodologia de avaliação
 
-Tornar a metodologia de avaliação um exercício pedagógico para as entidades obrigadas a cumprir os requisitos de acessibilidade parece ter sido um objetivo do legislador português na transposição da Diretiva 2016/2102. Começa por propor uma avaliação com um "procedimento simplificado automático", assim descrito:
+Tornar a metodologia de avaliação um exercício pedagógico para as entidades obrigadas a cumprir os requisitos de acessibilidade parece ter sido um objetivo do legislador português na transposição da Diretiva 2016/2102. A metodologia apresenta-se dividida em 3 etapas, correspondendo cada uma destas etapas a níveis de esforço crescente. Começa por propor uma avaliação com um "procedimento simplificado automático", assim descrito:
 
 <blockquote>
 
 - Procedimento simplificado automático ou semiautomático, correspondente a uma avaliação automática a uma amostra de páginas do sítio web composta, no mínimo, pela página de entrada e por todas as páginas hiperligadas à página de entrada e contemplando, sempre que possível, os vários tipos de templates utilizados, recorrendo a um validador automático ou semiautomático de acessibilidade web comummente utilizado no mercado;
 
-<cite>alínea a), n.º 1 do artigo 9º, do Decreto-lei n.º 83/2018</cite>
+<cite>Transcrição da alínea a), n.º 1 do artigo 9º, do Decreto-lei n.º 83/2018</cite>
 
 </blockquote>
 
-No caso da legislação portuguesa a metodologia de avaliação dos sítios Web foi concebida 
+A prática de 20 anos de avaliação de conteúdos Web mostra que a avaliação manual produz resultados mais robustos que os resultados que são produzidos pelos validadores automáticos. Por essa razão, a segunda etapa de avaliação proposta pela legislação portuguesa assenta numa avaliação manual. A lista de verificação para sítios Web que aparece referenciado neste artigo é o que compõe a secção II do presente Guia de Acessibilidade Web. Pretende-se com o presente Guia dotar a entidade de competências suficientes para poder executar estas duas etapas da avaliação na sua própria casa. A acessibilidade e os seus requisitos devem ser apreendidos por toda a equipa de colaboradores.
 
 <blockquote>
-<ol>
-<li>Para os sítios web, as entidades referidas no artigo 2.º devem adotar os seguintes procedimentos de monitorização:
-<ol type="a">
-<li>Procedimento simplificado automático ou semiautomático, correspondente a uma avaliação automática a uma amostra de páginas do sítio web composta, no mínimo, pela página de entrada e por todas as páginas hiperligadas à página de entrada e contemplando, sempre que possível, os vários tipos de templates utilizados, recorrendo a um validador automático ou semiautomático de acessibilidade web comummente utilizado no mercado;</li>
-<li>Procedimento simplificado manual, correspondente a uma avaliação manual pericial a uma amostra de páginas que permita responder à diversidade de elementos constantes da lista de verificação para sítios web publicada no sítio web www.acessibilidade.gov.pt;</li>
-<li>Testes de usabilidade com pessoas com deficiência, dos quais devem fazer parte como objeto de análise, pelo menos, uma tarefa e uma tipologia de utilizadores.</li>
-</ol>
-</li>
-<li>Para as aplicações móveis, as entidades previstas no artigo 2.º devem adotar os seguintes procedimentos:
-<ol type="a">
-<li>Procedimento simplificado automático ou semiautomático, correspondente a uma avaliação automática a uma amostra composta, no mínimo, pelos templates da aplicação, recorrendo a um validador automático ou semiautomático de acessibilidade comummente utilizado no mercado;</li>
-<li>Procedimento simplificado manual, correspondente a uma avaliação manual pericial a uma amostra de páginas que permita responder à diversidade de elementos constantes da lista de verificação para aplicações móveis publicada no sítio web www.acessibilidade.gov.pt;</li>
-<li>Testes de usabilidade com pessoas com deficiência, dos quais devem fazer parte, como objeto de análise, pelo menos uma tarefa e uma tipologia de utilizadores.</li>
-</ol>
-</li>
-<li>Consideram-se obrigatórios os procedimentos referenciados nas alíneas a) e b) dos n.os 1 e 2, sem prejuízo do disposto no número seguinte, e recomendado o procedimento referido na alínea c) dos respetivos números.</li>
-<li>O procedimento referido na alínea a) dos n.os 1 e 2 pode ser afastado sempre que os validadores automáticos ou semiautomáticos não existam ou não consigam processar o diagnóstico nas páginas da amostra.</li>
-<li>Todos os elementos resultantes da metodologia de avaliação prevista no presente artigo devem ser tornados públicos pelos proprietários dos sítios web e das aplicações móveis na respetiva declaração de acessibilidade referida no artigo 8.º</li>
-</ol>
+
+- Procedimento simplificado manual, correspondente a uma avaliação manual pericial a uma amostra de páginas que permita responder à diversidade de elementos constantes da lista de verificação para sítios web publicada no sítio web www.acessibilidade.gov.pt;
+
+<cite>Transcrição da alínea b), n.º 1 do artigo 9º, do Decreto-lei n.º 83/2018</cite>
+
 </blockquote>
 
+Por último, a 3ª etapa introduz pela primeira vez na legislação nacional, a necessidade de se efetuarem testes com utilizadores com deficiência. Pela primeira vez se introduz a questão de diferenciar claramente acessibilidade e usabilidade. A usabilidade não é a acessibilidade de pessoas com algum tipo de limitação funcional.
+
+<blockquote>
+
+- Testes de usabilidade com pessoas com deficiência, dos quais devem fazer parte como objeto de análise, pelo menos, uma tarefa e uma tipologia de utilizadores.</li>
+
+<cite>Transcrição da alínea c), n.º 1 do artigo 9º, do Decreto-lei n.º 83/2018</cite>
+
+</blockquote>
+
+De notar que os requisitos mínimos a alcançar estão definidos na Diretiva e na legislação portuguesa como os requisitos, ou na linguagem das WCAG, os critérios de sucesso, necessários para atingir o nível de conformidade 'AA' das WCAG 2.1 - última versão publicada pela recomendação do W3C datada de 5 de junho de 2018.
+
+Estas 3 etapas foram igualmente incorporadas no novo Selo de Usabilidade e Acessibilidade. Tal como na metodologia anterior, também na construção dos Selos Bronze, Prata e Ouro, de Usabilidade e Acessibilidade, a exigência de uma etapa para a outra é crescente. Assim, para o selo Bronze, em termos de acessibilidade, é necessário passar a bateria de testes de um validador automático para o nível 'AA' das WCAG 2.1; para o selo Prata é necessário passar a checklist "10 aspetos críticos de acessibilidade funcional (ver secção II do presente Guia); e para o selo Ouro é necessário efetuar testes com utilizadores reais.
 
 ## A Declaração de Acessibilidade e Usabilidade
+
+Na construção da Declaração de Acessibilidade e Usabilidade, a AMA, teve obviamente em atenção o modelo produzido pela Comissão Europeia e, olhando à metodologia de avaliação, considerou oportuno que a Declaração de Acessibilidade se transforme numa página em que esteja publicada todo o tipo de evidências que demonstrem o trabalho que a entidade levou a efeito para tornar os seus conteúdos mais acessíveis e mais usáveis. Por essa razão lhe atribuímos o nome de Declaração de Acessibilidade e Usabilidade.
+
+-----link para a declaração output ---- 
