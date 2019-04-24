@@ -20,6 +20,7 @@
   - [Capítulo 7: <em lang="en">Players</em> de vídeo ou áudio](https://github.com/jorgeponto/a11y/wiki/Cap%C3%ADtulo-7:-Players-de-v%C3%ADdeo-ou-áudio)
   - [Capítulo 8: Estrutura da página](https://github.com/jorgeponto/a11y/wiki/Cap%C3%ADtulo-8:-Estrutura-da-página)
   - [Capítulo 9: Gramática (x)HTML](https://github.com/jorgeponto/a11y/wiki/Cap%C3%ADtulo-9:-Gramática-(x)HTML)
+  - [Capítulo 10: Ficheiros PDF](https://github.com/jorgeponto/a11y/wiki/Cap%C3%ADtulo-10:-Ficheiros-PDF)
 - Secção III - Anexos
   - [Anexo I: Lista de verificação de Acessibilidade para sítios Web](https://github.com/jorgeponto/a11y/wiki/Anexo-I:-Lista-de-verificação-de-Acessibilidade-para-s%C3%ADtios-Web)
   - [Anexo II: Os critérios de sucesso de conformidade nível 'AA' das WCAG 2.1](#)
