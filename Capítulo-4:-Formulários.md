@@ -1,4 +1,18 @@
+voltar ao [sumário](https://github.com/jorgeponto/a11y/wiki/)
 
+conteúdo do capítulo:
+
+- [Introdução](#Introdução)
+- [Racional do ponto de verificação](#Racional-do-ponto-de-verificação)
+- [Requisitos a cumprir](#Requisitos-a-cumprir)
+- [Avaliação](#Avaliação)
+  - [Procedimento de teste](#Procedimento-de-teste)
+  - [Ferramentas de validação](#Ferramentas-de-validação)
+- [Checklist](#Checklist)
+
+## Introdução
+
+## Racional do ponto de verificação
 
 <p>Muitas pessoas com deficiência visual ou deficiência motora interagem com a <em>Web</em> (incluindo formulários) usando primeiramente um teclado em vez do rato. Como resultado, as suas interacções tendem a ser sequenciais pela ordem, amplamente controlada, como a página fora desenhada.</p>
 <p>As etiquetas, o acesso por teclado, as instruções claras, e o manuseamento eficaz de erros são importantes para a acessibilidade de formulários.</p>
