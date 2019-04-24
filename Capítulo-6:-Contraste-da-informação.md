@@ -140,3 +140,25 @@ http://www.colorzilla.com/firefox/
 http://wave.webaim.org 
 
 ## Checklist
+
+<table>
+<caption>Lista de verificação para contraste de informação</caption>
+ <tr>
+  <th text-align="left">verifique se:</th>
+  <th>sim</th>
+  <th>não</th>
+  <th><abbr title="não aplicável">n.a</abbr></th>
+ </tr>
+ <tr>
+  <td>a) para texto com tamanho normal, o rácio de contraste entre a cor do texto e a cor de fundo é superior a 4,5:1?</td>
+  <td></td>
+  <td></td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>b) para texto com tamanho grande, o rácio de contraste entre a cor do texto e a cor de fundo é superior a 3:1?</td>
+  <td></td>
+  <td></td>
+  <td></td>
+ </tr>
+</table>
