@@ -1,5 +1,15 @@
 voltar ao [sumário](https://github.com/jorgeponto/a11y/wiki/)
 
+conteúdo do capítulo:
+
+- [Introdução](#Introdução)
+- [Racional do ponto de verificação](#Racional-do-ponto-de-verificação)
+- [Requisitos a cumprir](#Requisitos-a-cumprir)
+- [Avaliação](#Avaliação)
+  - [Procedimento de teste](#Procedimento-de-teste)
+  - [Ferramentas de validação](#Ferramentas-de-validação)
+- [Checklist](#Checklist)
+
 ## Checklist
 
 <table>
