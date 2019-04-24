@@ -1,3 +1,5 @@
+voltar ao [sumário](https://github.com/jorgeponto/a11y/wiki/)
+
 conteúdo do capítulo:
 
 - [Introdução](#Introdução)
