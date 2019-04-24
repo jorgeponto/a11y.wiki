@@ -1,1 +1,2 @@
 - Captítulo 6: Contraste da informação
+- Anexo: Lista de verificação de Acessibilidade para sítios Web
