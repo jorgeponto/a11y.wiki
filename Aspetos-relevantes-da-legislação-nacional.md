@@ -1,6 +1,8 @@
 voltar ao [sumário](https://github.com/jorgeponto/a11y/wiki/)
 
-## Entidades abrangidas
+## Enquadramento
+
+## As entidades abrangidas
 
 O presente manual destina-se principalmente às entidades que estão obrigadas ao cumprimento da Lei n.º 36/2011, de 21 de junho, que estabelece a adoção de normas abertas nos sistemas informáticos do Estado, na sequência da qual surgiu o Regulamento Nacional de Interoperabilidade Digital (RNID). O último diploma que alterou a legislação que estabelece o RNID (Lei n.º 36/2011, de 21 de junho em conjunto com a Resolução do Conselho de Ministros n.º 2/2018, de 5 de janeiro) foi o Decreto-Lei n.º 83/2018, de 19 de outubro. Neste diploma, onde se estabelecem os requisitos de acessibilidade dos sítios <em>Web</em> e das aplicações móveis de organismos públicos, o grupo-alvo do RNID ficou assim definido:
 
@@ -26,3 +28,8 @@ O presente manual destina-se principalmente às entidades que estão obrigadas a
 </li></ol>
 <cite>Redação introduzida na Lei n.º 36/2011 pelo DL n.º 83/2018, de 19 de outubro</cite>
 </blockquote>
+
+## A metodologia de avaliação
+
+## A Declaração de Acessibilidade e Usabilidade
+
