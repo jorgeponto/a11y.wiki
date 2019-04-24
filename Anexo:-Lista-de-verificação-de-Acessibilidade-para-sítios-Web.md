@@ -3,34 +3,34 @@
 <table>
 <caption>10 aspetos críticos de acessibilidade funcional - Lista de verificação para sítios Web</caption>
  <tr>
-  <th style="width:70%; text-align:left;">1. Para <strong>menus de navegação</strong>, verifique se:</th>
-  <th style="width:10%">sim</th>
-  <th style="width:10%">não</th>
-  <th style="width:10%"><abbr title="não aplicável">n.a</abbr></th>
+  <th align="left">1. Para <strong>menus de navegação</strong>, verifique se:</th>
+  <th>sim</th>
+  <th>não</th>
+  <th><abbr title="não aplicável">n.a</abbr></th>
  </tr>
  <tr>
-  <td style="align:right">o menu de navegação está estruturado como uma lista de opções (com elementos nativos, do tipo <code>&lt;ul&gt;</code>, ou marcado com ARIA)?</td>
-  <td></td>
-  <td></td>
-  <td></td>
- </tr>
- <tr>
-  <td style="align:right">é possível selecionar as opções e as subopções do menu quer com rato quer com teclado?</td>
+  <td>o menu de navegação está estruturado como uma lista de opções (com elementos nativos, do tipo <code>&lt;ul&gt;</code>, ou marcado com ARIA)?</td>
   <td></td>
   <td></td>
   <td></td>
  </tr>
  <tr>
-  <td style="align:right">as imagens-link, caso existam no menu, estão corretamente legendadas?</td>
+  <td>é possível selecionar as opções e as subopções do menu quer com rato quer com teclado?</td>
   <td></td>
   <td></td>
   <td></td>
  </tr>
  <tr>
-  <th style="width:70%; text-align:left;">2. Para <strong>títulos e subtítulos</strong>, verifique se:</th>
-  <th style="width:10%">sim</th>
-  <th style="width:10%">não</th>
-  <th style="width:10%"><abbr title="não aplicável">n.a</abbr></th>
+  <td>as imagens-link, caso existam no menu, estão corretamente legendadas?</td>
+  <td></td>
+  <td></td>
+  <td></td>
+ </tr>
+ <tr>
+  <th align="left">2. Para <strong>títulos e subtítulos</strong>, verifique se:</th>
+  <th>sim</th>
+  <th>não</th>
+  <th><abbr title="não aplicável">n.a</abbr></th>
  </tr>
  <tr>
   <td>existe um título <code>&lt;h1&gt;</code> marcado na página?</td>
@@ -45,10 +45,10 @@
   <td></td>
  </tr>
  <tr>
-  <th style="width:70%; text-align:left;">3. Para <strong>tabelas de dados</strong>, verifique se:</th>
-  <th style="width:10%">sim</th>
-  <th style="width:10%">não</th>
-  <th style="width:10%"><abbr title="não aplicável">n.a</abbr></th>
+  <th align="left">3. Para <strong>tabelas de dados</strong>, verifique se:</th>
+  <th>sim</th>
+  <th>não</th>
+  <th><abbr title="não aplicável">n.a</abbr></th>
  </tr>
  <tr>
   <td>as células que constituem os cabeçalhos da tabela estão marcadas com o elemento <code>&lt;th&gt;</code>?</td>
@@ -63,10 +63,10 @@
   <td></td>
  </tr>
  <tr>
-  <th style="width:70%; text-align:left;">4. Para <strong>formulários</strong>, verifique se:</th>
-  <th style="width:10%">sim</th>
-  <th style="width:10%">não</th>
-  <th style="width:10%"><abbr title="não aplicável">n.a</abbr></th>
+  <th align="left">4. Para <strong>formulários</strong>, verifique se:</th>
+  <th>sim</th>
+  <th>não</th>
+  <th><abbr title="não aplicável">n.a</abbr></th>
  </tr>
  <tr>
   <td>ao clicar com o rato na etiqueta, o cursor surge no respetivo campo de edição?</td>
@@ -87,10 +87,10 @@
   <td></td>
  </tr>
  <tr>
-  <th style="width:70%; text-align:left;">5. Para <strong>gráficos e imagens-link</strong>, verifique se:</th>
-  <th style="width:10%">sim</th>
-  <th style="width:10%">não</th>
-  <th style="width:10%"><abbr title="não aplicável">n.a</abbr></th>
+  <th align="left">5. Para <strong>gráficos e imagens-link</strong>, verifique se:</th>
+  <th>sim</th>
+  <th>não</th>
+  <th><abbr title="não aplicável">n.a</abbr></th>
  </tr>
  <tr>
   <td>a imagem ou gráfico tem uma legenda curta (i.e. atributo <code>alt</code>)?</td>
@@ -111,10 +111,10 @@
   <td></td>
  </tr>
  <tr>
-  <th style="width:70%; text-align:left;">6. Para <strong>contrastes</strong>, verifique se:</th>
-  <th style="width:10%">sim</th>
-  <th style="width:10%">não</th>
-  <th style="width:10%"><abbr title="não aplicável">n.a</abbr></th>
+  <th align="left">6. Para <strong>contrastes</strong>, verifique se:</th>
+  <th>sim</th>
+  <th>não</th>
+  <th><abbr title="não aplicável">n.a</abbr></th>
  </tr>
  <tr>
   <td>para texto de tamanho normal (< 18pt ou < 14pt negrito), o rácio de contraste entre a cor do texto e a cor de fundo é superior a 4,5:1?</td>
@@ -129,10 +129,10 @@
   <td></td>
  </tr>
  <tr>
-  <th style="width:70%; text-align:left;">7. Para os <strong><em lang="en">players</em> (leitores) de vídeo ou de áudio</strong>, verifique se:</th>
-  <th style="width:10%">sim</th>
-  <th style="width:10%">não</th>
-  <th style="width:10%"><abbr title="não aplicável">n.a</abbr></th>
+  <th align="left">7. Para os <strong><em lang="en">players</em> (leitores) de vídeo ou de áudio</strong>, verifique se:</th>
+  <th>sim</th>
+  <th>não</th>
+  <th><abbr title="não aplicável">n.a</abbr></th>
  </tr>
  <tr>
   <td>é possível ativar os botões de controlo do leitor quer com o rato quer com o teclado?</td>
@@ -147,10 +147,10 @@
   <td></td>
  </tr>
  <tr>
-  <th style="width:70%; text-align:left;">8. Para <strong>estrutura da página</strong>, verifique se:</th>
-  <th style="width:10%">sim</th>
-  <th style="width:10%">não</th>
-  <th style="width:10%"><abbr title="não aplicável">n.a</abbr></th>
+  <th align="left">8. Para <strong>estrutura da página</strong>, verifique se:</th>
+  <th>sim</th>
+  <th>não</th>
+  <th><abbr title="não aplicável">n.a</abbr></th>
  </tr>
  <tr>
   <td>quando se retira a CSS, todos os elementos (x)HTML alinham à esquerda?</td>
@@ -183,10 +183,10 @@
   <td></td>
  </tr>
  <tr>
-  <th style="width:70%; text-align:left;">9. Para <strong>sintaxe de (x)HTML</strong>, verifique se:</th>
-  <th style="width:10%">sim</th>
-  <th style="width:10%">não</th>
-  <th style="width:10%"><abbr title="não aplicável">n.a</abbr></th>
+  <th align="left">9. Para <strong>sintaxe de (x)HTML</strong>, verifique se:</th>
+  <th>sim</th>
+  <th>não</th>
+  <th><abbr title="não aplicável">n.a</abbr></th>
  </tr>
  <tr>
   <td>a página não tem erros de (x)HTML?</td>
@@ -195,10 +195,10 @@
   <td></td>
  </tr>
  <tr>
-  <th style="width:70%; text-align:left;">10. Para <strong>ficheiros PDF</strong>, verifique se:</th>
-  <th style="width:10%">sim</th>
-  <th style="width:10%">não</th>
-  <th style="width:10%"><abbr title="não aplicável">n.a</abbr></th>
+  <th align="left">10. Para <strong>ficheiros PDF</strong>, verifique se:</th>
+  <th>sim</th>
+  <th>não</th>
+  <th><abbr title="não aplicável">n.a</abbr></th>
  </tr>
  <tr>
   <td>usando a aplicação <em lang="en">Adobe Reader</em>, é possível efetuar uma cópia do documento PDF e passar o respetivo conteúdo para um processador de texto sem perda de informação?</td>
