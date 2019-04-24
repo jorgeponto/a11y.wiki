@@ -15,8 +15,9 @@
   - [Capítulo 2: Títulos e subtítulos](https://github.com/jorgeponto/a11y/wiki/Cap%C3%ADtulo-2:-T%C3%ADtulos-e-subt%C3%ADtulos)
   - [Capítulo 3: Tabelas de dados](https://github.com/jorgeponto/a11y/wiki/Cap%C3%ADtulo-3:-Tabelas-de-dados)
   - [Capítulo 4: Formulários](https://github.com/jorgeponto/a11y/wiki/Cap%C3%ADtulo-4:-Formulários)
-  - [Capítulo 5: Gráficos e imagens-link](https://github.com/jorgeponto/a11y/wiki/Cap%C3%ADtulo-5:-Gráficos-e-imagens-link)
+  - [Capítulo 5: Gráficos e imagens-<em lang="en">link</em>](https://github.com/jorgeponto/a11y/wiki/Cap%C3%ADtulo-5:-Gráficos-e-imagens-link)
   - [Capítulo 6: Contraste da informação](https://github.com/jorgeponto/a11y/wiki/Cap%C3%ADtulo-6:-Contraste-da-informação)
+  - [Capítulo 7: <em lang="en">Players</em> de vídeo ou áudio](https://github.com/jorgeponto/a11y/wiki/Cap%C3%ADtulo-7:-Players-de-v%C3%ADdeo-ou-áudio)
 - Secção III - Anexos
   - [Anexo I: Lista de verificação de Acessibilidade para sítios Web](https://github.com/jorgeponto/a11y/wiki/Anexo-I:-Lista-de-verificação-de-Acessibilidade-para-s%C3%ADtios-Web)
   - [Anexo II: Os critérios de sucesso de conformidade nível 'AA' das WCAG 2.1](#)
