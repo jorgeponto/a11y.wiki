@@ -1,3 +1,5 @@
+[voltar ao sumário](https://github.com/jorgeponto/a11y/wiki)
+
 <table>
 <caption>10 aspetos críticos de acessibilidade funcional - Lista de verificação para sítios Web</caption>
  <tr>
