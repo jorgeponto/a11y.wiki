@@ -9,7 +9,7 @@
     - [As entidades abrangidas](#)
     - [A metodologia de avaliação](#)
     - [A Declaração de Acessibilidade e Usabilidade](#)
-  - Tecnologias de Apoio, Agentes de Utilizador e Ferramentas de Autor
+  - [Tecnologias de Apoio, Agentes de Utilizador e Ferramentas de Autor](#)
 - Secção II - 10 aspetos críticos de acessibilidade funcional a rever manualmente
   - [Capíutlo 1: Menu de navegação principal](https://github.com/jorgeponto/a11y/wiki/Cap%C3%ADtulo-1:-Menu-de-navegação-principal)
   - [Capítulo 2: Títulos e subtítulos](https://github.com/jorgeponto/a11y/wiki/Cap%C3%ADtulo-2:-T%C3%ADtulos-e-subt%C3%ADtulos)
