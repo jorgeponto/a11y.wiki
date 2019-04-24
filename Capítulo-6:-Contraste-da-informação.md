@@ -1,3 +1,14 @@
+conteúdo do capítulo:
+
+- [Introdução](#Introdução)
+- [Racional do ponto de verificação](#Racional-do-ponto-de-verificação)
+- [Requisitos a cumprir](#Requisitos-a-cumprir)
+- [Avaliação](#Avaliação)
+  - [Procedimento de teste][#Procedimento-de-teste]
+  - [Ferramentas de validação][#Ferramentas-de-validação]
+- [Checklist](#Checklist)
+
+
 ## Introdução
 
 A cor apresenta-se nas WCAG 2.1 com duas funções essenciais: 
@@ -21,7 +32,7 @@ De acordo com o critério de sucesso 1.4.1 - Utilização da cor, um critério d
 
 Mas neste capítulo vamos-nos dedicar à cor enquanto parâmetro que afeta a legibilidade da informação. Tentaremos responder a perguntas como: porque devo ter atenção às cores da letra e do fundo? Quais são os contraste mínimos que devo respeitar? Quais são os requisitos que devo respeitar? Como posso medir se a cor da letra que escolhi é suficientemente contrastante com o fundo que estou a usar?
 
-## Porque razão é a cor dos conteúdos uma variável relevante?
+## Racional do ponto de verificação
 
 A cor é um fator determinante para quem usa a visão para ler informação escrita. A cor não só influencia a maior ou menor legibilidade do texto como pode mesmo tornar a leitura impossível. A perceção das cores não é igual para todas as pessoas e pode mesmo alterar-se com a idade ou com patologias como a diabetes, lesões oculares várias que podem afetar o globo ocular, a retina, o nervo óptico ou mesmo lesões do foro cerebral. Nas situações mais graves, quase sempre resulta numa baixa visão adquirida ou congénita com maior ou menor influência ao nível da perceção das cores. 
 
@@ -84,6 +95,7 @@ Já no nível de conformidade ‘AAA’ e para o caso do texto, encontramos aind
 Mas atenção, há exceções a estes rácios que se encontram enumeradas nos respetivos critérios que transcrevemos a seguir.
 
 <blockquote>
+
 **Critério de Sucesso 1.4.3 Contraste (Mínimo) (nível AA)**
 
 A apresentação visual do texto e das imagens de texto têm de ter, pelo menos, um rácio de contraste de 4.5:1, excepto nos seguintes casos:
@@ -110,7 +122,7 @@ A apresentação visual do texto e das imagens de texto tem, pelo menos, um rác
 
 Por último, a técnica G174 das Técnicas para as WCAG 2.0 abre uma possibilidade relevante para o cumprimento destes critérios: a disponibilização na página não conforme de um controlo com um rácio de contraste suficiente que permita aos utilizadores mudar para uma apresentação da mesma página que faça uso de rácios de contraste suficientes.
 
-## Como avaliar?
+## Avaliação
 
 ### Procedimento de teste
 
@@ -126,7 +138,7 @@ Noutros casos, tal não é possível, e neste caso, uma das ferramentas que pode
 
 (...)
 
-### Ferramentas para validação:
+### Ferramentas de validação
 
 - Contrast Checker:<br>
 https://contrastchecker.com
