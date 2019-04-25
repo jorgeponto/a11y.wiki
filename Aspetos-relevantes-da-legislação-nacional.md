@@ -9,14 +9,6 @@ conteúdo do presente capítulo:
 
 ## Enquadramento
 
-A Diretiva (UE) 2016/2102, de 26 de outubro de 2016, do Parlamento Europeu e do Conselho, sobre a acessibilidade dos sítios Web e das aplicações móveis de organismos do setor público tem por objeto, a fim de melhorar o funcionamento do mercado interno, aproximar as disposições legislativas, regulamentares e administrativas dos Estados-Membros relacionadas com os requisitos de acessibilidade dos sítios Web e das aplicações móveis.
-
-Os fornecedores de informação e serviços, tais como os organismos do setor público, confiam cada vez mais na Internet para produzir, coligir e disponibilizar uma vasta gama de informações e serviços por via eletrónica, que são essenciais para o público.
-
-Os fornecedores de sítios Web, aplicações móveis, suportes lógicos e tecnologias conexas acessíveis incluem um grande número de pequenas e médias empresas - PME. Devido às diferenças entre os Estados-Membros no que diz respeito às especificações e às regras relativas à acessibilidade da Web, a competitividade e o crescimento dos fornecedores são dificultados pelos custos adicionais que têm de suportar com o desenvolvimento e a comercialização de produtos e serviços relacionados com a acessibilidade da Web a nível transfronteiriço.
-
-Num quadro harmonizado, o setor de conceção e desenvolvimento de sítios Web e de aplicações móveis deverá encontrar menos barreiras ao exercício da sua atividade no mercado interno, ao mesmo tempo que os custos para os organismos do setor público e outras entidades que contratem produtos e serviços relacionados com a acessibilidade dos sítios Web e das aplicações móveis deverão ser reduzidos.
-
 A evolução para uma sociedade digital oferece aos utilizadores novas formas de acederem à informação e aos serviços. No caso das pessoas com limitações funcionais graves, sensoriais, cognitivas ou de caráter físico, a informação digital apresenta-se mesmo, para muitos, como a única que oferece uma possibilidade de acesso. A Internet e a digitalização da informação são duas das caraterísticas, que, no final da década de 90, levou o Governo Português a diagnosticar que estávamos à beira de uma revolução no que diz respeito ao acesso à informação e à comunicação por parte de pessoas com limitações funcionais graves. Portugal teve igualmente um papel de relevo no impulso da acessibilidade digital no seio da União Europeia. Ao assumir a Presidência da União Europeia no primeiro semestre de 2000, foram várias as iniciativas de sensibilização, entre elas uma conferência ministerial dedicada ao tema, que levaram à introdução dos requisitos de acessibilidade Web, pela primeira vez, num plano estratégico que envolvia todos os Estados-Membros: o Plano eEurope2002.
 
 Em 1997, com a publicação do Livro Verde para a Sociedade da Informação, reconhecia-se nas características da Sociedade da Informação uma oportunidade à participação e à inclusão de pessoas com necessidades especiais.
