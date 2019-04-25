@@ -20,8 +20,38 @@ A existência de erros provoca geralmente problemas difíceis de determinar o se
 
 ## Requisitos
 
+A escrita correta em conformidade para com as especificações correspondentes à versão de (x)HTML (`<!Doctype>`) contribui para que os conteúdos se apresentem mais robustos. 
 
+<blockquote>
 
+4. Robusto
+
+O conteúdo deve ser suficientemente robusto de forma a poder ser interpretado por uma ampla variedade de agentes de utilizador, incluindo as tecnologias de apoio.
+
+</blockquote>
+
+Dentro do princípio 4, a diretriz 4.1 refere-se explicitamente a compatibilidade.
+
+<blockquote> 
+
+Diretriz 4.1 Compatível
+
+Maximize a compatibilidade para com os agentes de utilizador atuais e futuros, incluindo as tecnologias de apoio.
+
+</blockquote>
+
+Dentro da diretriz 4.1, um dos critérios de sucesso, o 4.1.1, é dedicado á análise sintática de linguagens de marcação como é o caso do (x)HTML.
+
+<blockquote>
+
+*Critério de Sucesso 4.1.1 Análise Sintática (Nível A)*
+
+No conteúdo implementado por meio de linguagens de marcação, os elementos têm <em lang="en">tags</em> de início e fim, os elementos estão encadeados de acordo com as suas especificações, os elementos não têm atributos duplicados e qualquer ID é único, exceto onde as especificações permitam estas características.
+
+NOTA
+Um início ou fim de <em lang="en">tags</em> em que falte um caráter crítico da sua construção são consideradas não completas, como seja o caso da falta de um sinal de maior ou o uso de diferentes sinais de aspas.
+
+</blockquote>
 
 ## Avaliação
 
