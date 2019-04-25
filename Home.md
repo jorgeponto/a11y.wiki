@@ -2,7 +2,7 @@
 
 - [Introdução](#)
 - Secção I - Legislação, Normas e Conceitos básicos
-  - [A Diretiva Europeia e a Norma Europeia EN 301 549](#)
+  - [A Diretiva Europeia e a Norma Europeia EN 301 549](https://github.com/jorgeponto/a11y/wiki/A-Diretiva-Europeia-e-a-Norma-Europeia-EN-301-549)
   - [A estrutura das WCAG 2.1](#)
   - [Aspetos relevantes da legislação nacional](https://github.com/jorgeponto/a11y/wiki/Aspetos-relevantes-da-legislação-nacional)
     - [Enquadramento](https://github.com/jorgeponto/a11y/wiki/Aspetos-relevantes-da-legislação-nacional#Enquadramento)
