@@ -8,7 +8,7 @@ Os fornecedores de sítios Web, aplicações móveis, suportes lógicos e tecnol
 
 Num quadro harmonizado, o setor de conceção e desenvolvimento de sítios Web e de aplicações móveis deverá encontrar menos barreiras ao exercício da sua atividade no mercado interno, ao mesmo tempo que os custos para os organismos do setor público e outras entidades que contratem produtos e serviços relacionados com a acessibilidade dos sítios Web e das aplicações móveis deverão ser reduzidos.
 
-Para a prossecução de requisitos de acessibilidade harmonizados
+Para a prossecução de requisitos de acessibilidade harmonizados a Comissão Europeia mandatou o grupo de peritos das organizações europeias de normalização, CEN, CENELEC e ETSI, conhecidos por Mandate 376, a criarem uma Norma Europeia Harmonizada para sítios Web e aplicações móveis, elaborada em apoio da Diretiva (UE) 2016/2102 do Parlamento Europeu e do Conselho. A Comissão publicou no Jornal Oficial da União Europeia a 20 de dezembro de 2018 a [Decisão de Execução (UE) 2018/2048](http://www.acessibilidade.gov.pt/arquivo/1728#de-20182048) que nos dá conta da conclusão e publicação da referida Norma Europeia Harmonizada.
 
 A Funka, empresa sueca especializada em consultoria na área da acessibilidade, com o patrocínio da Microsoft, produziu a [vídeo-série "Introdução à Norma Europeia EN 301 549"](http://www.acessibilidade.gov.pt/arquivo/1125). A equipa da Unidade ACESSO, que integra atualmente a Equipa de Experiência Digital da AMA, legendou para português os 13 episódios. Recomendamos a visualização, especialmente dos episódios 9º (1ª parte) e 9º (2ª parte), dedicados ao capítulo 9 da Norma: a Web.
 
