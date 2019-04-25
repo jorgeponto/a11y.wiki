@@ -30,3 +30,10 @@ Assim, diz-se que um sítio Web:
 - está em conformidade com o nível 'AAA' das WCAG 2.1 quando cumpre todos os 30 critérios de sucesso de nível 'A' mais os 20 critérios de sucesso de nível 'AA' mais os 28 critérios de sucesso de nível 'AAA'. Ou seja, um total de 78 critérios de sucesso.
 
 De acordo com a Diretiva 2016/2102, transposta para Portugal pelo Decreto-lei n.º 83/2018, o nível de conformidade a adotar é o nível 'AA', o que significa cumprir um total de 50 critérios de sucesso.
+
+## Documentos WCAG 2.1
+
+- (05 de junho 2018). [Diretrizes de Acessibilidade para Conteúdo Web 2.1 - *rascunho em português*](http://acessibilidade.tk/wcag/wcag21-pt-PT.html).
+- (19 de abril 2019). [Understanding WCAG 2.1](https://www.w3.org/WAI/WCAG21/Understanding/).
+- (19 de abril 2019). <em lang="en">[Techniques for WCAG 2.1](https://www.w3.org/WAI/WCAG21/Techniques/)</em>.
+
