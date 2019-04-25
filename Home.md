@@ -23,6 +23,6 @@
   - [Capítulo 9: Gramática (x)HTML](https://github.com/jorgeponto/a11y/wiki/Cap%C3%ADtulo-9:-Gramática-(x)HTML)
   - [Capítulo 10: Ficheiros PDF](https://github.com/jorgeponto/a11y/wiki/Cap%C3%ADtulo-10:-Ficheiros-PDF)
 - Secção III - Anexos
-  - [Anexo I: Checklist - 10 aspetos críticos de Acessibilidade funcional para sítios Web](https://github.com/jorgeponto/a11y/wiki/Anexo-I:-Lista-de-verificação-de-Acessibilidade-para-s%C3%ADtios-Web)
+  - [Anexo I: Checklist - 10 aspetos críticos de Acessibilidade funcional para sítios Web](https://github.com/jorgeponto/a11y/wiki/Anexo-I:-Checklist---10-aspetos-cr%C3%ADticos-de-Acessibilidade-funcional-para-s%C3%ADtios-Web)
   - [Anexo II: Os critérios de sucesso de conformidade nível 'AA' das WCAG 2.1](https://github.com/jorgeponto/a11y/wiki/Anexo-II:-Os-critérios-de-sucesso-de-conformidade-n%C3%ADvel-'AA'-das-WCAG-2.1)
   - [Anexo III: Requisitos da EN 301 549 para sítios Web e Aplicações Móveis](https://github.com/jorgeponto/a11y/wiki/Anexo-III:-Requisitos-da-EN-301-549-para-s%C3%ADtios-Web-e-Aplicações-Móveis)
