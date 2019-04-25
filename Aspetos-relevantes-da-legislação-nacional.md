@@ -2,6 +2,7 @@ voltar ao [sumário](https://github.com/jorgeponto/a11y/wiki/)
 
 conteúdo do presente capítulo:
 - [Enquadramento](#Enquadramento)
+- [Datas-limite para estar em conformidade](#Datas--limite-para-estar-em-conformidade)
 - [As entidades abrangidas](#As-entidades-abrangidas)
 - [A metodologia de avaliação](#A-metodologia-de-avaliação)
 - [A Declaração de Acessibilidade e Usabilidade](#A-Declaração-de-Acessibilidade-e-Usabilidade)
@@ -27,6 +28,18 @@ Em 2007, o Governo Português volta a publicar uma atualização da política de
 O terceiro momento legislativo em matéria de acessibilidade Web começa a desenhar-se em 2011, com a publicação da Lei n.º 36/2011, de 21 de junho, diploma que estabelece a adoção de normas abertas nos sistemas informáticos do Estado, e acaba por se concretizar em 2012 com a publicação do Regulamento Nacional de Interoperabilidade Digital (RCM n.º 91/2012, de 8 de novembro, revogado pela RCM n.º 2/2018, de 5 de janeiro). Com o RNID, os requisitos de acessibilidade passam a integrar o conjunto de normas abertas aplicáveis ao Estado, a palavra obrigatório passa a ser aplicada aos níveis de conformidade e a versão 2.0 da recomendação do W3C para as Diretrizes de Acessibilidade para Conteúdo Web passa a ser a especificação técnica a usar como requisito de acessibilidade.
 
 O legislador do recém Decreto-lei n.º 83/2018, de 19 de outubro, aproveitou tudo o que de melhor a história da acessibilidade Web em Portugal nos legou. Alguns conceitos simples de acessibilidade de 1999 foram transpostos, os mecanismos de acompanhamento da RCM de 2007 foram adaptados e são agora liderados pela AMA - Agência para a Modernização Administrativa, I.P., e, inclusivamente, a manutenção da trajetória inclusiva que a matéria da acessibilidade Web percorreu ao longo dos últimos 20 anos se mantém - com início em 1999 por via de um diploma autónomo, reforçado em 2007 ainda em diploma autónomo, a matéria da acessibilidade Web culmina em 2012 integrada no conjunto de normas abertas aplicáveis ao Estado, ao qual se pretende que continuem associadas.
+
+## Datas-limite para estar em conformidade
+
+De acordo com o artigo 19.º do DL n.º 83/2018, as datas-limite para alcançar conformidade nível 'AA' para com as WCAG 2.1: 
+
+<blockquote>
+
+- Para os sítios web publicados a partir de 23 de setembro de 2018, inclusive, em 23 de setembro de 2019;
+- Para os sítios web publicados antes de 23 de setembro de 2018, em 23 de setembro de 2020;
+- Para todas as aplicações móveis, em 23 de junho de 2021.
+
+</blockquote>
 
 ## As entidades abrangidas
 
