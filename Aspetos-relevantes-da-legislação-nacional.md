@@ -1,6 +1,10 @@
 voltar ao [sumário](https://github.com/jorgeponto/a11y/wiki/)
 
-
+conteúdo do presente capítulo:
+- [Enquadramento](#Enquadramento)
+- [As entidades abrangidas](#As-entidades-abrangidas)
+- [A metodologia de avaliação](#A-metodologia-de-avaliação)
+- [A Declaração de Acessibilidade e Usabilidade](#A-Declaração-de-Acessibilidade-e-Usabilidade)
 
 ## Enquadramento
 
