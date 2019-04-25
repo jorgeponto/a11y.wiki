@@ -10,7 +10,8 @@ Num quadro harmonizado, o setor de conceção e desenvolvimento de sítios Web e
 
 Para a prossecução de requisitos de acessibilidade harmonizados
 
-A Funka, empresa sueca especializada em consultoria na área da acessibilidade, com o patrocínio da Microsoft, produziu a [vídeo-série "Introdução à Norma Europeia EN 301 549"](http://www.acessibilidade.gov.pt/arquivo/1125). A equipa da Unidade ACESSO, que integra atualmente a Equipa de Experiência Digital da AMA, legendou para português os 13 episódios. Recomendamos a visualização, especialmente dos episódios 9º (1ª parte) e 9º (2ª parte), dedicados à Web.
+A Funka, empresa sueca especializada em consultoria na área da acessibilidade, com o patrocínio da Microsoft, produziu a [vídeo-série "Introdução à Norma Europeia EN 301 549"](http://www.acessibilidade.gov.pt/arquivo/1125). A equipa da Unidade ACESSO, que integra atualmente a Equipa de Experiência Digital da AMA, legendou para português os 13 episódios. Recomendamos a visualização, especialmente dos episódios 9º (1ª parte) e 9º (2ª parte), dedicados ao capítulo 9 da Norma: a Web.
+
 <ul>
 <li class="row">
 <div class="c4">
@@ -19,8 +20,7 @@ A Funka, empresa sueca especializada em consultoria na área da acessibilidade, 
 <div class="c8">
 <p><a href="https://www.youtube.com/watch?v=73EdfgAPw8E&amp;list=PLfCFZkKjngqrnEaIymHKvsym025w0cOF3&amp;index=9">9. Web (1ª parte).</a></p>
 <p>Vídeo 9, 1ª parte: este vídeo inclui a 1ª parte do capítulo 9 da norma EN 301 549: Capítulo 9, requisitos sobre web.</p>
-</div>
-</li>
+</div></li>
 <li class="row">
 <div class="c4">
 <img src="http://www.acessibilidade.gov.pt/image/en301549/video10.png" alt="Vídeo 10:">
@@ -28,6 +28,5 @@ A Funka, empresa sueca especializada em consultoria na área da acessibilidade, 
 <div class="c8">
 <p><a href="https://www.youtube.com/watch?v=73EdfgAPw8E&amp;list=PLfCFZkKjngqrnEaIymHKvsym025w0cOF3&amp;index=10">9. Web (2ª parte). </a></p>
 <p>Vídeo 9, 2ª parte: este vídeo inclui a 2ª parte do capítulo 9 da norma EN 301 549: Capítulo 9, requisitos sobre web.</p>
-</div>
-</li>
+</div></li>
 </ul>
