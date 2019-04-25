@@ -12,6 +12,27 @@ conteúdo do capítulo:
 
 ## Introdução
 
+No presente capítulo apenas abordamos a validação de páginas que se apresentem em tecnologias (x)HTML. Caso utilize uma outra tecnologia de marcação para os seus conteúdos Web procure validadores que analisem a respetiva sintaxe com as respetivas especificações.
+
+A existência de erros provoca geralmente problemas difíceis de determinar o seu real impacto. Mesmo erros, aparentemente simples, como o fechar incorretamente uma tag de HTML pode ter um impacto significativo. É bom saber que os navegadores Web fazem limpeza de código antes de apresentarem a página ao utilizador mas que cada fabricante o faz de forma diferente. Muitas vezes, os problemas de informação que se apresenta de forma inconsistente em diferentes navegadores Web tem a sua explicação em erros de sintaxe que ninguém validou.
+
+## Avaliação
+
+### Procedimento de teste
+
+A validação aqui proposta, compara a marcação usada na edição das páginas Web para com as especificações da respetiva tecnologia. É uma validação gramatical muito idêntica à validação ortográfica. 
+
+O procedimento de teste referenciado, por exemplo na técnica G134 - Validação de páginas Web, para tecnologias HTML, é bastante simples:
+
+1. submeta cada uma das páginas a um validador de HTML;
+2. verifique se não existem erros de validação.
+
+Se o passo 2 é verdadeiro, então o critério passa.
+
+### Ferramentas de validação
+
+O W3C disponibiliza de um validador de HTML - <em lang="en">Markup Validation Service</em> - que se encontra em [https://validator.w3.org](https://validator.w3.org).
+
 ## Checklist
 
 <table>
