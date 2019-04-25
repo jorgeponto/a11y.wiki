@@ -66,21 +66,24 @@ O procedimento de teste referenciado, por exemplo na técnica G134 - Validação
 
 Se o passo 2 é verdadeiro, então o critério passa.
 
+NOTA:
 Relembramos que o relatório de acessibilidade do validador AccessMonitor, desenvolvido pela AMA, solicita ao validador do W3C que efetue a validação do (x)HTML da página, e incorpora o resultado no relatório.
 
 ### Ferramentas de validação
 
-O W3C disponibiliza de um validador de HTML - <em lang="en">Markup Validation Service</em> - que se encontra em [https://validator.w3.org](https://validator.w3.org).
+O W3C disponibiliza um validador de HTML - <em lang="en">Markup Validation Service</em> - que se encontra em: [https://validator.w3.org](https://validator.w3.org).
+
+Basta colocar o URL da página pretendida e o validador devolve um relatório.
 
 ## Checklist
 
 <table>
 <caption>Lista de verificação à <strong>sintaxe de (x)HTML</strong></caption>
  <tr>
-  <th style="width:70%; text-align:left;">verifique se:</th>
-  <th style="width:10%">sim</th>
-  <th style="width:10%">não</th>
-  <th style="width:10%"><abbr title="não aplicável">n.a</abbr></th>
+  <th align="left">verifique se:</th>
+  <th>sim</th>
+  <Th>não</th>
+  <th><abbr title="não aplicável">n.a</abbr></th>
  </tr>
  <tr>
   <td>a) a página não tem erros de (x)HTML?</td>
