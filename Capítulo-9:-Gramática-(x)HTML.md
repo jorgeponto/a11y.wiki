@@ -24,7 +24,7 @@ A escrita correta em conformidade para com as especificações correspondentes �
 
 <blockquote>
 
-4. Robusto
+**4. Robusto**
 
 O conteúdo deve ser suficientemente robusto de forma a poder ser interpretado por uma ampla variedade de agentes de utilizador, incluindo as tecnologias de apoio.
 
@@ -34,7 +34,7 @@ Dentro do princípio 4, a diretriz 4.1 refere-se explicitamente a compatibilidad
 
 <blockquote> 
 
-Diretriz 4.1 Compatível
+**Diretriz 4.1 Compatível**
 
 Maximize a compatibilidade para com os agentes de utilizador atuais e futuros, incluindo as tecnologias de apoio.
 
@@ -44,7 +44,7 @@ Dentro da diretriz 4.1, um dos critérios de sucesso, o 4.1.1, é dedicado á an
 
 <blockquote>
 
-*Critério de Sucesso 4.1.1 Análise Sintática (Nível A)*
+**Critério de Sucesso 4.1.1 Análise Sintática (Nível A)**
 
 No conteúdo implementado por meio de linguagens de marcação, os elementos têm <em lang="en">tags</em> de início e fim, os elementos estão encadeados de acordo com as suas especificações, os elementos não têm atributos duplicados e qualquer ID é único, exceto onde as especificações permitam estas características.
 
