@@ -6,6 +6,7 @@
   - [A estrutura das WCAG 2.1](https://github.com/jorgeponto/a11y/wiki/A-estrutura-das-WCAG-2.1)
     - [Enquadramento](https://github.com/jorgeponto/a11y/wiki/A-estrutura-das-WCAG-2.1#Enquadramento)
     - [As versões das WCAG](https://github.com/jorgeponto/a11y/wiki/A-estrutura-das-WCAG-2.1#As-versões-das-WCAG)
+    - [A organização das WCAG 2.1](https://github.com/jorgeponto/a11y/wiki/A-estrutura-das-WCAG-2.1#A-organização-das-WCAG-2.1)
   - [Aspetos relevantes da legislação nacional](https://github.com/jorgeponto/a11y/wiki/Aspetos-relevantes-da-legislação-nacional)
     - [Enquadramento](https://github.com/jorgeponto/a11y/wiki/Aspetos-relevantes-da-legislação-nacional#Enquadramento)
     - [Datas-limite para estar em conformidade](https://github.com/jorgeponto/a11y/wiki/Aspetos-relevantes-da-legislação-nacional#Datas-limite-para-estar-em-conformidade)
