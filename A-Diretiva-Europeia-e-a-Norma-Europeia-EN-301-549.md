@@ -1,3 +1,5 @@
+voltor ao [sumário](https://github.com/jorgeponto/a11y/wiki/)
+
 Com o fim de melhorar o funcionamento do mercado interno da União Europeia, a [Diretiva (UE) 2016/2102, de 26 de outubro de 2016](http://www.acessibilidade.gov.pt/publicacoes/diretiva2016-2102), do Parlamento Europeu e do Conselho, sobre a acessibilidade dos sítios Web e das aplicações móveis de organismos do setor público tem por objeto aproximar as disposições legislativas, regulamentares e administrativas dos Estados-Membros relacionadas com os requisitos de acessibilidade dos sítios Web e das aplicações móveis.
 
 Os fornecedores de informação e serviços, tais como os organismos do setor público, confiam cada vez mais na Internet para produzir, coligir e disponibilizar uma vasta gama de informações e serviços por via eletrónica, que são essenciais para o público.
