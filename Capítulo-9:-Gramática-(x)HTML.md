@@ -14,7 +14,14 @@ conteúdo do capítulo:
 
 No presente capítulo apenas abordamos a validação de páginas que se apresentem em tecnologias (x)HTML. Caso utilize uma outra tecnologia de marcação para os seus conteúdos Web procure validadores que analisem a respetiva sintaxe com as respetivas especificações.
 
+## Racional do ponto de verificação
+
 A existência de erros provoca geralmente problemas difíceis de determinar o seu real impacto. Mesmo erros, aparentemente simples, como o fechar incorretamente uma tag de HTML pode ter um impacto significativo. É bom saber que os navegadores Web fazem limpeza de código antes de apresentarem a página ao utilizador mas que cada fabricante o faz de forma diferente. Muitas vezes, os problemas de informação que se apresenta de forma inconsistente em diferentes navegadores Web tem a sua explicação em erros de sintaxe que ninguém validou.
+
+## Requisitos
+
+
+
 
 ## Avaliação
 
@@ -28,6 +35,8 @@ O procedimento de teste referenciado, por exemplo na técnica G134 - Validação
 2. verifique se não existem erros de validação.
 
 Se o passo 2 é verdadeiro, então o critério passa.
+
+Relembramos que o relatório de acessibilidade do validador AccessMonitor, desenvolvido pela AMA, solicita ao validador do W3C que efetue a validação do (x)HTML da página, e incorpora o resultado no relatório.
 
 ### Ferramentas de validação
 
