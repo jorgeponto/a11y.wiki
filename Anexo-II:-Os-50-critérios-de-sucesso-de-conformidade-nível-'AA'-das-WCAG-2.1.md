@@ -4,19 +4,19 @@ A lista dos 50 critérios de sucesso que concorrem para o nível de conformidade
 
 ## Percetível
 
-- TEXT ALTERNATIVES
-  - 1.1.1: Non-text content [A]
-- TIME-BASED MEDIA
-  - 1.2.1: Audio-only and video-only (Prerecorded) [A]
-  - 1.2.2: Captions (Prerecorded) [A]
-  - 1.2.3: Audio Description or Media Alternative [A]
-  - 1.2.4: Captions (Live) [AA]
-  - 1.2.5: Audio Description [AA]
-- ADAPTABLE
-  - 1.3.4: Orientation [AA][2.1]
-  - 1.3.5: Identify Input Purpose [AA][2.1]
-  - 1.3.1: Info and Relationships [A]
-  - 1.3.2: Meaningful Sequence [A]
+- ALTERNATIVAS EM TEXTO 
+  - 1.1.1: Conteúdo não textual [A]
+- MÉDIA DINÂMICA OU CONTÍNUA 
+  - 1.2.1: Apenas áudio e apenas vídeo (pré-gravado) [A]
+  - 1.2.2: Legendagem (pré-gravado) [A]
+  - 1.2.3: Áudiodescrição [A]
+  - 1.2.4: Legendagem (em Direto) [AA]
+  - 1.2.5: Áudiodescrição [AA]
+- ADAPTÁVEL 
+  - 1.3.4: Orientação [AA][2.1]
+  - 1.3.5: Identificar propósito de entrada [AA][2.1]
+  - 1.3.1: Info e relacionamentos [A]
+  - 1.3.2: Sequência significante [A]
   - 1.3.3: Sensory Characteristics [A]
 - DISTINGUISHABLE
   - 1.4.10: Reflow [AA][2.1]
