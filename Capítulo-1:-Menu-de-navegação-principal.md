@@ -16,7 +16,7 @@ Geralmente num sítio Web existem vários menus de navegação. Neste capítulo 
 
 O menu principal de um sítio Web é, por regra, o mecanismo de entrada, ou passagem, para as partes mais importantes do sítio Web. Não conseguir aceder, entender, manusear o menu principal é uma barreira à entrada e à utilização do sítio Web e o princípio do descalabro e da insatisfação que levará o utilizador a procurar uma navegação através do motor de busca ou a procurar soluções fora do sítio Web.
 
-## Racional
+## Racional do ponto de verificação
 
 ------a desenvolver ------
 O menu de navegação principal é como a porta de entrada de uma casa. Para entrar dentro de casa é preciso alcançar a porta e passar a porta. Se não o conseguirmos fazer, será impossível usufruir da casa. Num sítio Web, podemos muito bem usar a porta como metáfora para representar o menu principal. Se o utilizador não encontrar o menu principal ou não conseguir navegar pelas suas opções e subopções então nunca irá conseguir usufruir da informação ou dos serviços disponíveis nesse sítio.
