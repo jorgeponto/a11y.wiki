@@ -14,7 +14,7 @@ conteúdo do presente capítulo:
 
 Geralmente num sítio Web existem vários menus de navegação. Neste capítulo vamos apenas debruçarmo-nos sobre o menu que constitui no sítio Web o menu principal de navegação. Geralmente ele está presente em todas as páginas do sítio Web e posicionado no topo das páginas.
 
-O menu principal de um sítio Web é, por regra, o mecanismo de entrada, ou passagem, para as partes mais importantes do sítio Web. Não conseguir aceder, entender, manusear o menu principal é uma barreira à entrada e à utilização do sítio Web e o princípio do descalabro e da insatisfação que levará o utilizador a procurar uma navegação através do motor de busca ou a procurar soluções fora do sítio Web.
+O menu principal de um sítio Web é, por regra, o mecanismo de entrada, ou passagem, para as partes mais importantes do sítio Web. Não conseguir aceder, entender ou manusear o menu principal é uma barreira à entrada e à utilização do sítio Web, e o princípio do descalabro e da insatisfação que levará o utilizador a procurar uma estratégia alternativa de navegação, por exemplo através do motor de busca do sítio ou mesmo, a procurar soluções fora do sítio Web.
 
 ## Racional do ponto de verificação
 
