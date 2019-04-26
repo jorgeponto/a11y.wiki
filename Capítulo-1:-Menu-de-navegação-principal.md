@@ -18,12 +18,27 @@ O menu principal de um sítio Web é, por regra, o mecanismo de entrada, ou pass
 
 ## Racional do ponto de verificação
 
-------a desenvolver ------
-O menu de navegação principal é como a porta de entrada de uma casa. Para entrar dentro de casa é preciso alcançar a porta e passar a porta. Se não o conseguirmos fazer, será impossível usufruir da casa. Num sítio Web, podemos muito bem usar a porta como metáfora para representar o menu principal. Se o utilizador não encontrar o menu principal ou não conseguir navegar pelas suas opções e subopções então nunca irá conseguir usufruir da informação ou dos serviços disponíveis nesse sítio.
+Um menu é, em termos estruturais, uma lista de opções. Quando o número de elementos a disponibilizar é grande, por questões de facilidade de leitura e maquetização espacial, organizam-se esses mesmos elementos em opções e subopões. Na Checklist "Conteúdos" do selo de Usabilidade e Acessibilidade recomenda-se que o menu e os submenus não tenha mais de 9 opções.
 
-Numa página Web, um menu é, em termos estruturais, uma lista de opções. Quando o número de elementos a disponibilizar é grande, por questões de facilidade de leitura e maquetização espacial, organizam-se esses mesmos elementos em opções e subopões. Através do sentido da visão, a perceção desta organização é, quase sempre, simples, lógica e evidente - os designers gráficos são, em 99% dos casos, muito bons a transmitir a organização de um menu a quem faz uso da visão. A dificuldade surge quando o menu tem de ser percecionado por outra via que não através da imagem - por exemplo, como representar um menu no caso de uma pessoa cega?
+Há dois parâmetros num menu que é importante preservar: a noção de lista de opções e o facto de as opções e as subopções terem que ser alcançadas por utilizadores que usem um rato, ou qualquer outro dispositivo apontador, ou o teclado, ou qualquer outra tecnologia que navegue pelo menu com estratégias de navegação iguais ás utilizadas pelo teclado.
 
-Quase sempre, em acessibilidade Web, a resposta a esta e outras perguntas de representar algo de uma outra forma, para ir ao encontro das capacidades de um utilizador com determinadas limitações funcionais, é dada pela conjugação de duas tecnologias: as tecnologias de acesso e as tecnologias de marcação do conteúdo digital. Por exemplo, no caso de uma pessoa cega, quando nos referimos a tecnologias de acesso estamos a falar do navegador Web e do leitor de ecrã.
+A preservação da semântica "lista de opções" é, por exemplo em HTML, preservada usando elementos de HTML próprios para marcar listas. É o caso do exemplo que se apresenta abaixo:
+
+```html
+<ul>
+   <li>início</li>
+   <li>Recursos
+      <ul>
+         <li>Tutorial sobre imagens</li>
+         <li>Tutorial sobre formulários</li>
+       <ul>
+    </li>
+    <li>Blogue</li>
+</ul>
+```
+Figura: exemplo de um menu de opções encadeadas
+
+A representação visual, horizontal ou vertical, com as subopções abertas ou fechadas, deve ser controlada com o uso de CSS (folha de estilo em cascata).
 
 ## Checklist
 
