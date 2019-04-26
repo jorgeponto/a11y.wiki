@@ -17,29 +17,29 @@ A lista dos 50 critérios de sucesso que concorrem para o nível de conformidade
   - 1.3.5: Identificar propósito de entrada [AA][2.1]
   - 1.3.1: Info e relacionamentos [A]
   - 1.3.2: Sequência significante [A]
-  - 1.3.3: Sensory Characteristics [A]
-- DISTINGUISHABLE
-  - 1.4.10: Reflow [AA][2.1]
-  - 1.4.11: Non-text Contrast [AA][2.1]
-  - 1.4.12: Text Spacing [AA][2.1]
-  - 1.4.13: Content on Hover or Focus [AA][2.1]
-  - 1.4.1: Use of Color [A]
-  - 1.4.2: Audio Control [A]
-  - 1.4.3: Contrast (Minimum) [AA]
-  - 1.4.4: Resize text [AA]
-  - 1.4.5: Images of Text [AA]
+  - 1.3.3: Características sensoriais [A]
+- DISTINGUÍVEL 
+  - 1.4.10: Realinhar [AA][2.1]
+  - 1.4.11: Contraste de conteúdo não textual [AA][2.1]
+  - 1.4.12: Espaçamento de texto [AA][2.1]
+  - 1.4.13: Conteúdo _on hover_ ou _focus_ [AA][2.1]
+  - 1.4.1: Utilização da cor [A]
+  - 1.4.2: Controlo de Audio [A]
+  - 1.4.3: Contraste (Mínimo) [AA]
+  - 1.4.4: Redimensionar texto [AA]
+  - 1.4.5: Imagens de texto [AA]
 
 ## Operável
 
-- KEYBOARD ACCESSIBLE
-  - 2.1.4: Character Key Shortcuts [A][2.1]
-  - 2.1.1: Keyboard [A]
-  - 2.1.2: No Keyboard Trap [A]
-- ENOUGH TIME
-  - 2.2.1: Timing Adjustable [A]
-  - 2.2.2: Pause, Stop, Hide [A]
-- SEIZURES
-  - 2.3.1: Three Flashes or Below Threshold [A]
+- ACESSÍVEL POR TECLADO 
+  - 2.1.4: Teclas de atalho caráter [A][2.1]
+  - 2.1.1: Teclado [A]
+  - 2.1.2: Não bloquear o teclado [A]
+- TEMPO SUFICIENTE 
+  - 2.2.1: Tempo ajustável [A]
+  - 2.2.2: Pausar, parar, ocultar [A]
+- CONVULSÕES E REAÇÕES FÍSICAS 
+  - 2.3.1: Três flashes ou abaixo do limiar [A]
 - NAVIGABLE
   - 2.4.1: Bypass Blocks [A]
   - 2.4.2: Page Titled [A]
