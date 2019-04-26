@@ -1,5 +1,8 @@
 voltar ao [sumário](https://github.com/jorgeponto/a11y/wiki/)
 
+NOTA: 
+-------ainda não está terminado
+
 conteúdo do presente capítulo:
 
 - [Introdução](#Introdução)
@@ -20,7 +23,10 @@ O menu principal de um sítio Web é, por regra, o mecanismo de entrada, ou pass
 
 Um menu é, em termos estruturais, uma lista de opções. Quando o número de elementos a disponibilizar é grande, por questões de facilidade de leitura e maquetização espacial, organizam-se esses mesmos elementos em opções e subopões. Na Checklist "Conteúdos" do selo de Usabilidade e Acessibilidade recomenda-se que o menu e os submenus não tenha mais de 9 opções.
 
-Há dois parâmetros num menu que é importante preservar: a noção de lista de opções e o facto de as opções e as subopções terem que ser alcançadas por utilizadores que usem um rato, ou qualquer outro dispositivo apontador, ou o teclado, ou qualquer outra tecnologia que navegue pelo menu com estratégias de navegação iguais ás utilizadas pelo teclado.
+Há dois parâmetros num menu que é importante preservar: 
+
+- a noção de lista de opções e;
+- o facto de as opções e as subopções terem que ser alcançadas por utilizadores que usem um rato, ou qualquer outro dispositivo apontador, ou o teclado, ou qualquer outra tecnologia que navegue pelo menu com estratégias de navegação iguais ás utilizadas pelo teclado.
 
 A preservação da semântica "lista de opções" é, por exemplo em HTML, preservada usando elementos de HTML próprios para marcar listas. É o caso do exemplo que se apresenta abaixo:
 
@@ -31,14 +37,63 @@ A preservação da semântica "lista de opções" é, por exemplo em HTML, prese
       <ul>
          <li>Tutorial sobre imagens</li>
          <li>Tutorial sobre formulários</li>
-       <ul>
+      </ul>
     </li>
     <li>Blogue</li>
 </ul>
 ```
 Figura: exemplo de um menu de opções encadeadas
 
-A representação visual, horizontal ou vertical, com as subopções abertas ou fechadas, deve ser controlada com o uso de CSS (folha de estilo em cascata).
+A representação visual, horizontal ou vertical, com as subopções abertas ou fechadas, deve ser controlada com o uso de CSS (folhas de estilo em cascata).
+
+Alcançar as opções e as subopções usando apenas um teclado ou usando apenas um rato está relacionado com o uso de manipulares de eventos de javascript independentes (do tipo `onfocus` e `onblur`) ou então redundantes, próprios para o rato (tipo `onmouseover`) ou para o teclado (`onkeypress`).
+
+## Requisitos a cumprir
+
+Acesso com teclado e com rato
+
+Imagens-link, equivalentes alternativos em texto
+
+Estrutura do menu ...
+
+## Avaliação
+
+### Procedimento de teste
+
+*Analisar a estrutura do menu*
+
+A estrutura do menu poderá ser analisada desativando as folhas de estilo. Por exemplo, no caso do menu cujo código apresentámos na figura atrás obteríamos algo como:
+
+<blockquote>
+
+- início
+- Recursos
+  - Tutorial sobre imagens
+  - Tutorial sobre formulários
+- Blogue
+
+</blockquote>
+
+Ou seja, uma lista encadeada com o estilo definido por **Tim Berners-Lee** no início dos anos 90.
+
+*Acesso às opções e subopções usando apenas o rato ou usando apenas o teclado*
+
+Uma das formas mais fáceis para testar este critério é "estacionar" o rato e, usando apenas o teclado, tentar navegar pelas opções e subopções pressionando na tecla `TAB` para andar para a frente e `Shift-TAB` para andar para trás.
+
+Pode-se fazer o mesmo mas desta vez usando apenas o rato. Será pouco provável que o rato esteja condicionado de aceder a alguma opção ou subopção mas poderá acontecer.
+
+*Imagens-link*
+
+Desative as imagens (usando por exemplo uma barra de ferramentas de acessibilidade para o browser) e verifique se no lugar das imagens aparecem alternativas equivalentes em texto. Também pode efetuar a leitura recorrendo a um leitor de ecrã.
+
+
+### Ferramentas de teste
+
+Para analisar a estrutura pode-se usar uma "Barra de Ferramentas de Acessibilidade" para instalar no navegador Web. Geralmente estas barras de ferramentas dispõem de opções para retirar os estilos da página.
+
+Para análise das imagens-link nas barras de ferramentas também é possível solicitar uma análise ao texto alternativo existente nas imagens.
+
+Outra possibilidade é usar um leitor de ecrã como é o caso do NVDA (opensource e disponível gratuitamente), ChromeVox existente no navegador Web da Google, o Chrome.
 
 ## Checklist
 
@@ -51,19 +106,19 @@ A representação visual, horizontal ou vertical, com as subopções abertas ou 
   <th><abbr title="não aplicável">n.a</abbr></th>
  </tr>
  <tr>
-  <td style="align:right">a) o menu de navegação está marcado como uma lista do tipo <code>&lt;ul&gt;</code>?</td>
+  <td>a) o menu de navegação está marcado como uma lista do tipo <code>&lt;ul&gt;</code>?</td>
   <td></td>
   <td></td>
   <td></td>
  </tr>
  <tr>
-  <td style="align:right">b) é possível navegar com rato e com teclado?</td>
+  <td>b) é possível navegar com rato e com teclado?</td>
   <td></td>
   <td></td>
   <td></td>
  </tr>
  <tr>
-  <td style="align:right">c) as imagens-link, caso existam no menu, estão corretamente legendadas?</td>
+  <td>c) as imagens-link, caso existam no menu, estão corretamente legendadas?</td>
   <td></td>
   <td></td>
   <td></td>
