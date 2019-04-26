@@ -40,39 +40,39 @@ A lista dos 50 critérios de sucesso que concorrem para o nível de conformidade
   - 2.2.2: Pausar, parar, ocultar [A]
 - CONVULSÕES E REAÇÕES FÍSICAS 
   - 2.3.1: Três flashes ou abaixo do limiar [A]
-- NAVIGABLE
-  - 2.4.1: Bypass Blocks [A]
-  - 2.4.2: Page Titled [A]
-  - 2.4.3: Focus Order [A]
-  - 2.4.4: Link Purpose (In Context) [A]
-  - 2.4.5: Multiple Ways [AA]
-  - 2.4.6: Headings and Labels [AA]
-  - 2.4.7: Focus Visible [AA]
-- POINTER ACCESSIBLE
-  - 2.5.1: Pointer Gestures [A][2.1]
-  - 2.5.2: Pointer Cancellation [A][2.1]
-  - 2.5.3: Label in Name [A][2.1]
-  - 2.5.4: Motion Actuation [A][2.1]
+- NAVEGÁVEL 
+  - 2.4.1: Saltar blocos [A]
+  - 2.4.2: Página intitulada [A]
+  - 2.4.3: Ordem do foco [A]
+  - 2.4.4: Propósito da hiperligação (em contexto) [A]
+  - 2.4.5: Múltplas formas [AA]
+  - 2.4.6: Cabeçalhos e etiquetas [AA]
+  - 2.4.7: Foco Vísivel [AA]
+- MODALIDADES DE ENTRADA 
+  - 2.5.1: Gestos de apontador [A][2.1]
+  - 2.5.2: Cancelamento de apontador [A][2.1]
+  - 2.5.3: Etiqueta no nome [A][2.1]
+  - 2.5.4: Atuação de movimento [A][2.1]
 
 ## Compreensível
 
-- READABLE
-  - 3.1.1: Language of Page [A]
-  - 3.1.2: Language of Parts [AA]
-- PREDICTABLE
-  - 3.2.1: On Focus [A]
-  - 3.2.2: On Input [A]
-  - 3.2.3: Consistent Navigation [AA]
-  - 3.2.4: Consistent Identification [AA]
-- INPUT ASSISTANCE
-  - 3.3.1: Error Identification [A]
-  - 3.3.2: Labels or Instructions [A]
-  - 3.3.3: Error Suggestion [AA]
-  - 3.3.4: Error Prevention (Legal, Financial, Data) [AA]
+- LEGÍVEL 
+  - 3.1.1: Idioma da página [A]
+  - 3.1.2: Idioma das partes [AA]
+- PREVISÍVEL 
+  - 3.2.1: Sobre o foco [A]
+  - 3.2.2: Sobre uma entrada [A]
+  - 3.2.3: Navegação consistente [AA]
+  - 3.2.4: Identificação Consistente [AA]
+- ASSISTÊNCIA NA ENTRADA 
+  - 3.3.1: Identificação de erro [A]
+  - 3.3.2: Etiquetas ou instruções [A]
+  - 3.3.3: Sugestão de correção de erro [AA]
+  - 3.3.4: Prevenção de erro (legal, financeiro, dados) [AA]
 
 ## Robusto
 
-- COMPATIBLE
-  - 4.1.3: Status Messages [AA][2.1]
-  - 4.1.1: Parsing [A]
-  - 4.1.2: Name, Role, Value [A]
+- COMPATÍVEL 
+  - 4.1.3: Mensagens de _status_ [AA][2.1]
+  - 4.1.1: Análise sintática [A]
+  - 4.1.2: Nome, papel, valor [A]
