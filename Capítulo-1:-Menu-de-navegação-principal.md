@@ -1,6 +1,6 @@
 voltar ao [sumário](https://github.com/jorgeponto/a11y/wiki/)
 
-conteúdo do capítulo:
+conteúdo do presente capítulo:
 
 - [Introdução](#Introdução)
 - [Racional do ponto de verificação](#Racional-do-ponto-de-verificação)
