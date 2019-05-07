@@ -100,7 +100,7 @@ Estas 3 etapas foram igualmente incorporadas no novo Selo de Usabilidade e Acess
 
 ## A Declaração de Acessibilidade e Usabilidade
 
-Na construção da Declaração de Acessibilidade e Usabilidade, a AMA, teve obviamente em atenção o [modelo produzido pela Comissão Europeia](http://www.acessibilidade.gov.pt/arquivo/1728#de-20181523) e, observando a metodologia de avaliação proposta no Decreto-lei n.º 83/2018, considerou oportuno que a *Declaração de Acessibilidade e Usabilidade* se transforme na página que publica todo o tipo de evidências que demonstrem o trabalho que a entidade está a levar a efeito para tornar os seus conteúdos digitais mais acessíveis e mais usáveis. Por essa razão lhe atribuímos o nome de *Declaração de Acessibilidade e Usabilidade*.
+Na construção da Declaração de Acessibilidade e Usabilidade, a AMA, teve em atenção o [modelo produzido pela Comissão Europeia](http://www.acessibilidade.gov.pt/arquivo/1728#de-20181523) e, observando a metodologia de avaliação proposta no Decreto-lei n.º 83/2018, considerou oportuno que a *Declaração de Acessibilidade e Usabilidade* se transforme na página que publica todas as evidências que demonstrem o trabalho que a entidade está a levar a efeito para tornar os seus conteúdos digitais mais acessíveis e mais usáveis. Por essa razão foi-lhe atribuído o nome de *Declaração de Acessibilidade e Usabilidade*.
 
 No caso português optou-se por criar uma *Declaração de Acessibilidade e Usabilidade* por cada sítio Web ou aplicação móvel.
 
