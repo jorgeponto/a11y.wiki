@@ -1,5 +1,5 @@
 table of contents:
-- [Solicitation Language for Web sites and applications]()
+- [Solicitation Language for Web sites and applications](#solicitation-language-for-web-sites-and-applications)
 - [Functional accessibility requirements for web sites and applications](#functional-accessibility-requirements-for-web-sites-and-applications)
 
 Solicitation Language for Web sites and applications
