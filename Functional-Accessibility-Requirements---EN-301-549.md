@@ -220,10 +220,10 @@ and is therefore deemed to conform with EN 301 549.
 have met the web content requirements of clause 9.2 and the conformance
 requirements of clause 9.3\".
 
-+-------------+-------------+-------------+-------------+-------------+
+|-------------|-------------|-------------|-------------|-------------|
 | EN 301 549  | Notes       | Clause met  | Not         | Explanation |
 | Clauses     |             | (Y/N)       | Applicable  | s           |
-+=============+=============+=============+=============+=============+
+|=============|=============|=============|=============|=============|
 | 9.2.1       |             |             |             |             |
 | Non-text    |             |             |             |             |
 | content     |             |             |             |             |
