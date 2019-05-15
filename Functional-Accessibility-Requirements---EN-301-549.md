@@ -220,3 +220,60 @@ and is therefore deemed to conform with EN 301 549.
 have met the web content requirements of clause 9.2 and the conformance
 requirements of clause 9.3\".
 
+<table>
+	<tr>
+		<th>EN 301 549 Clauses</th>
+		<th>Notes</th>
+		<th>Clause&nbsp;met (Y/N)</th>
+		<th>Not Applicable</th>
+		<th>Explanations</th>
+	</tr>
+	<tr>
+		<td>
+			<p>9.2.1 Non-text content</p>
+			<p>Where <abbr title="Information and Communication Technology">ICT</abbr> is a web page, it shall satisfy WCAG 2.0 Success Criterion 1.1.1 Non-text content.</p>
+			<p><strong>WCAG 2.0 Success Criterion 1.1.1 Non-text content</strong></p>
+			<p>All non-text content that is presented to the user has a text  alternative that serves the equivalent purpose, except for the  situations listed below:</p>
+			<ul>
+				<li><strong>Controls, Input:</strong>&nbsp;If non-text content is a control  or accepts user input, then it has a name that describes its purpose.  (Refer to WCAG 2.0 Guideline 4.1 for additional requirements for  controls and content that accepts user input.)</li>
+				<li><strong>Time-Based Media:</strong>&nbsp;If non-text content is time-based  media, then text alternatives at least provide descriptive  identification of the non-text content. (Refer to WCAG 2.0 Guideline 1.2  for additional requirements for media.)</li>
+				<li><strong>Test:</strong>&nbsp;If non-text content is a test or exercise  that would be invalid if presented in text, then text alternatives at  least provide descriptive identification of the non-text content.</li>
+				<li><strong>Sensory:</strong>&nbsp;If non-text content is primarily intended  to create a specific sensory experience, then text alternatives at least  provide descriptive identification of the non-text content.</li>
+				<li><strong>CAPTCHA:</strong>&nbsp;If the purpose of non-text content is to  confirm that content is being accessed by a person rather than a  computer, then text alternatives that identify and describe the purpose  of the non-text content are provided, and alternative forms of CAPTCHA  using output modes for different types of sensory perception are  provided to accommodate different disabilities.</li>
+				<li><strong>Decoration, Formatting, Invisible:</strong>&nbsp;If non-text  content is pure decoration, is used only for visual formatting, or is  not presented to users, then it is implemented in a way that it can be  ignored by assistive technology.</li>
+			</ul>
+		</td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>
+			<p>9.2.2 Audio-only and video-only (pre-recorded)</p>
+			<p>Where <abbr title="Information and Communication Technology">ICT</abbr> is a web page, it shall satisfy WCAG 2.0 Success Criterion 1.2.1 Audio-only and Video-only (Pre-recorded).</p>
+			<p><strong>WCAG 2.0 success criterion: Audio-only and video-only (pre-recorded)</strong></p>
+			<p>For pre-recorded audio-only and pre-recorded video-only media, the  following are true, except when the audio or video is a media  alternative for text and is clearly labelled as such:</p>
+			<ul>
+				<li>Pre-recorded Audio-only: An alternative for time-based media is  provided that presents equivalent information for pre-recorded  audio-only content.</li>
+				<li>Pre-recorded Video-only: Either an alternative for time-based media  or an audio track is provided that presents equivalent information for  pre-recorded video-only content.</li>
+			</ul>
+		</td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>
+			<p>9.2.3 Captions (pre-recorded)</p>
+			<p>Where <abbr title="Information and Communication Technology">ICT</abbr> is a web page, it shall satisfy WCAG 2.0 Success Criterion 1.2.2 Captions (Pre-recorded).</p>
+			<p><strong>WCAG 2.0 success criterion: Captions (pre-recorded)</strong></p>
+			<p>Captions are provided for all prerecorded audio content in  synchronized media, except when the media is a media alternative for  text and is clearly labeled as such.</p>
+		</td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td></td>
+	</tr>
+</table>
