@@ -1,5 +1,10 @@
 # Mapeamento EN 301 549 e WCAG 2.0
 
+Número de critérios de Sucesso abrangidos pela EN 301 549:
+- 25 critérios de sucesso de nível 'A';
+- 12 critérios de sucesso de nível 'AA'.
+- Total 25 + 12 = 37 + 1
+
 |Cláusula EN| Critério de Sucesso WCAG | Descrição |
 |:----------|:----------|:----------------------|
 | 9.2.1 | 1.1.1 (2.0) (A) | Non-text content |
