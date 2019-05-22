@@ -2,7 +2,7 @@
 ## Páginas Web - relação EN 301 549 e WCAG 2.1
 
 - CS de A: 20 critérios de sucesso
-- CS de AA: 20 critérios de sucesso
+- CS de AA: 30 critérios de sucesso
 - WCAG 2.1 (critérios novos): 12 critérios de sucesso
 - Total conformidade AA: 50 critérios de sucesso
 
