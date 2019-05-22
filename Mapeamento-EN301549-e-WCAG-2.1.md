@@ -9,8 +9,8 @@
 | Cláusula | Descrição | WCAG 2.1 |
 |:---------|:----------|:-----|
 | 9.1.1.1 | Non-text content | [1.1.1](https://acessibilidade.tk/wcag/wcag21-pt-PT.html#non-text-content) (A) |
-| 9.1.2.1 | Audio-only and video-only (pre-recorded) | 1.2.1 (A) |
-| 9.1.2.2 | Captions (pre-recorded) | 1.2.2 (A) |
+| 9.1.2.1 | Audio-only and video-only (pre-recorded) | [1.2.1](https://acessibilidade.tk/wcag/wcag21-pt-PT.html#audio-only-and-video-only-prerecorded) (A) |
+| 9.1.2.2 | Captions (pre-recorded) | (1.2.2)[https://acessibilidade.tk/wcag/wcag21-pt-PT.html#captions-prerecorded] (A) |
 | 9.1.2.3 | Audio description or media alternative (pre-recorded) | 1.2.3 (A) |
 | 9.1.2.4 | Captions (live) | 1.2.4 (AA) |
 | 9.1.2.5 | Audio description (pre-recorded) | 1.2.5 (AA) |
