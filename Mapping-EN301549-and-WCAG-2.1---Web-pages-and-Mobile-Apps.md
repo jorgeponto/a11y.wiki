@@ -12,53 +12,53 @@ Note: Web Pages that conform to all of clauses 9.1 to 9.4, and the conformance r
 | 9.1.1.1 | Non-text content | [1.1.1](https://acessibilidade.tk/wcag/wcag21-pt-PT.html#non-text-content) (A) |
 | 9.1.2.1 | Audio-only and video-only (pre-recorded) | [1.2.1](https://acessibilidade.tk/wcag/wcag21-pt-PT.html#audio-only-and-video-only-prerecorded) (A) |
 | 9.1.2.2 | Captions (pre-recorded) | [1.2.2](https://acessibilidade.tk/wcag/wcag21-pt-PT.html#captions-prerecorded) (A) |
-| 9.1.2.3 | Audio description or media alternative (pre-recorded) | 1.2.3 (A) |
-| 9.1.2.4 | Captions (live) | 1.2.4 (AA) |
-| 9.1.2.5 | Audio description (pre-recorded) | 1.2.5 (AA) |
-| 9.1.3.1 | Info and relationships | 1.3.1 (A) |
-| 9.1.3.2 | Meaningful sequence | 1.3.2 (A) |
-| 9.1.3.3 | Sensory characteristics | 1.3.3 (A) |
-| 9.1.3.4 | Orientation | 1.3.4 (AA) [2.1] |
-| 9.1.3.5 | Identify input purpose | 1.3.5 (AA) [2.1]|
-| 9.1.4.1 | Use of colour | 1.4.1 (A) |
-| 9.1.4.2 | Audio control | 1.4.2 (A) |
-| 9.1.4.3 | Contrast (minimum) | 1.4.3 (AA) |
-| 9.1.4.4 | Resize text | 1.4.4 (AA) |
-| 9.1.4.5 | Images of text | 1.4.5 (AA) |
-| 9.1.4.10 | Reflow | 1.4.10 (AA) [2.1] |
-| 9.1.4.11 | Non-text contrast | 1.4.11 (AA) [2.1] |
-| 9.1.4.12 | Text spacing | 1.4.12 (AA) [2.1] |
-| 9.1.4.13 | Content on hover or focus | 1.4.13 (AA) [2.1] |
-| 9.2.1.1 | Keyboard | 2.1.1 (A) |
-| 9.2.1.2 | No keyboard trap | 2.1.2 (A) |
-| 9.2.1.4 | Character key shortcuts | 2.1.4 (A) [2.1] |
-| 9.2.2.1 | Timing adjustable | 2.2.1 (A) |
-| 9.2.2.2 | Pause, stop, hide | 2.2.2 (A) |
-| 9.2.3.1 | Three flashes or below threshold | 2.3.1 (A) |
-| 9.2.4.1 | Bypass blocks | 2.4.1 (A) |
-| 9.2.4.2 | Page titled | 2.4.2 (A) |
-| 9.2.4.3 | Focus Order | 2.4.3 (A) |
-| 9.2.4.4 | Link purpose (in context) | 2.4.4 (A) |
-| 9.2.4.5 | Multiple ways | 2.4.5 (AA) |
-| 9.2.4.6 | Headings and labels | 2.4.6 (AA) |
-| 9.2.4.7 | Focus visible | 2.4.7 (AA) |
-| 9.2.5.1 | Pointer gestures | 2.5.1 (A) [2.1] |
-| 9.2.5.2 | Pointer cancellation | 2.5.2 (A) [2.1] |
-| 9.2.5.3 | Label in name | 2.5.3 (A) [2.1] |
-| 9.2.5.4 | Motion actuation | 2.5.4 (A) [2.1] |
-| 9.3.1.1 | Language of page | 3.1.1 (A) |
-| 9.3.1.2 | Language of parts | 3.1.2 (AA) |
-| 9.3.2.1 | On focus | 3.2.1 (A) |
-| 9.3.2.2 | On input | 3.2.2 (A) |
-| 9.3.2.3 | Consistent navigation | 3.2.3 (AA) |
-| 9.3.2.4 | Consistent identification | 3.2.4 (AA) |
-| 9.3.3.1 | Error identification | 3.3.1 (A) |
-| 9.3.3.2 | Labels or instructions | 3.3.2 (A) |
-| 9.3.3.3 | Error suggestion | 3.3.3 (AA) |
-| 9.3.3.4 | Error prevention (legal, financial, data) | 3.3.4 (AA) |
-| 9.4.1.1 | Parsing | 4.1.1 (A) |
-| 9.4.1.2 | Name, role, value | 4.1.2 (A) |
-| 9.4.1.3 | Status messages | 4.1.3 (AA) [2.1] |
+| 9.1.2.3 | Audio description or media alternative (pre-recorded) | [1.2.3](https://acessibilidade.tk/wcag/wcag21-pt-PT.html#audio-description-or-media-alternative-prerecorded) (A) |
+| 9.1.2.4 | Captions (live) | [1.2.4](https://acessibilidade.tk/wcag/wcag21-pt-PT.html#captions-live) (AA) |
+| 9.1.2.5 | Audio description (pre-recorded) | [1.2.5](https://acessibilidade.tk/wcag/wcag21-pt-PT.html#audio-description-prerecorded) (AA) |
+| 9.1.3.1 | Info and relationships | [1.3.1](https://acessibilidade.tk/wcag/wcag21-pt-PT.html#info-and-relationships) (A) |
+| 9.1.3.2 | Meaningful sequence | [1.3.2](https://acessibilidade.tk/wcag/wcag21-pt-PT.html#meaningful-sequence) (A) |
+| 9.1.3.3 | Sensory characteristics | [1.3.3](https://acessibilidade.tk/wcag/wcag21-pt-PT.html#sensory-characteristics) (A) |
+| 9.1.3.4 | Orientation | [1.3.4](https://acessibilidade.tk/wcag/wcag21-pt-PT.html#orientation) (AA) [2.1] |
+| 9.1.3.5 | Identify input purpose | [1.3.5](https://acessibilidade.tk/wcag/wcag21-pt-PT.html#identify-input-purpose) (AA) [2.1]|
+| 9.1.4.1 | Use of colour | [1.4.1](https://acessibilidade.tk/wcag/wcag21-pt-PT.html#use-of-color) (A) |
+| 9.1.4.2 | Audio control | [1.4.2](https://acessibilidade.tk/wcag/wcag21-pt-PT.html#audio-control) (A) |
+| 9.1.4.3 | Contrast (minimum) | [1.4.3](https://acessibilidade.tk/wcag/wcag21-pt-PT.html#contrast-minimum) (AA) |
+| 9.1.4.4 | Resize text | [1.4.4](https://acessibilidade.tk/wcag/wcag21-pt-PT.html#resize-text) (AA) |
+| 9.1.4.5 | Images of text | [1.4.5](https://acessibilidade.tk/wcag/wcag21-pt-PT.html#images-of-text) (AA) |
+| 9.1.4.10 | Reflow | [1.4.10](https://acessibilidade.tk/wcag/wcag21-pt-PT.html#reflow) (AA) [2.1] |
+| 9.1.4.11 | Non-text contrast | [1.4.11](https://acessibilidade.tk/wcag/wcag21-pt-PT.html#non-text-contrast) (AA) [2.1] |
+| 9.1.4.12 | Text spacing | [1.4.12](https://acessibilidade.tk/wcag/wcag21-pt-PT.html#text-spacing) (AA) [2.1] |
+| 9.1.4.13 | Content on hover or focus | [1.4.13](https://acessibilidade.tk/wcag/wcag21-pt-PT.html#content-on-hover-or-focus) (AA) [2.1] |
+| 9.2.1.1 | Keyboard | [2.1.1](https://acessibilidade.tk/wcag/wcag21-pt-PT.html#keyboard) (A) |
+| 9.2.1.2 | No keyboard trap | [2.1.2](https://acessibilidade.tk/wcag/wcag21-pt-PT.html#no-keyboard-trap) (A) |
+| 9.2.1.4 | Character key shortcuts | [2.1.4](https://acessibilidade.tk/wcag/wcag21-pt-PT.html#character-key-shortcuts) (A) [2.1] |
+| 9.2.2.1 | Timing adjustable | [2.2.1](https://acessibilidade.tk/wcag/wcag21-pt-PT.html#timing-adjustable) (A) |
+| 9.2.2.2 | Pause, stop, hide | [2.2.2](https://acessibilidade.tk/wcag/wcag21-pt-PT.html#pause-stop-hide) (A) |
+| 9.2.3.1 | Three flashes or below threshold | [2.3.1](https://acessibilidade.tk/wcag/wcag21-pt-PT.html#three-flashes-or-below-threshold) (A) |
+| 9.2.4.1 | Bypass blocks | [2.4.1](https://acessibilidade.tk/wcag/wcag21-pt-PT.html#bypass-blocks) (A) |
+| 9.2.4.2 | Page titled | [2.4.2](https://acessibilidade.tk/wcag/wcag21-pt-PT.html#page-titled) (A) |
+| 9.2.4.3 | Focus Order | [2.4.3](https://acessibilidade.tk/wcag/wcag21-pt-PT.html#focus-order) (A) |
+| 9.2.4.4 | Link purpose (in context) | [2.4.4](https://acessibilidade.tk/wcag/wcag21-pt-PT.html#link-purpose-in-context) (A) |
+| 9.2.4.5 | Multiple ways | [2.4.5](https://acessibilidade.tk/wcag/wcag21-pt-PT.html#multiple-ways) (AA) |
+| 9.2.4.6 | Headings and labels | [2.4.6](https://acessibilidade.tk/wcag/wcag21-pt-PT.html#headings-and-labels) (AA) |
+| 9.2.4.7 | Focus visible | [2.4.7](https://acessibilidade.tk/wcag/wcag21-pt-PT.html#focus-visible) (AA) |
+| 9.2.5.1 | Pointer gestures | [2.5.1](https://acessibilidade.tk/wcag/wcag21-pt-PT.html#pointer-gestures) (A) [2.1] |
+| 9.2.5.2 | Pointer cancellation | [2.5.2](https://acessibilidade.tk/wcag/wcag21-pt-PT.html#pointer-cancellation) (A) [2.1] |
+| 9.2.5.3 | Label in name | [2.5.3](https://acessibilidade.tk/wcag/wcag21-pt-PT.html#label-in-name) (A) [2.1] |
+| 9.2.5.4 | Motion actuation | [2.5.4](https://acessibilidade.tk/wcag/wcag21-pt-PT.html#motion-actuation) (A) [2.1] |
+| 9.3.1.1 | Language of page | [3.1.1](https://acessibilidade.tk/wcag/wcag21-pt-PT.html#language-of-page) (A) |
+| 9.3.1.2 | Language of parts | [3.1.2](https://acessibilidade.tk/wcag/wcag21-pt-PT.html#language-of-parts) (AA) |
+| 9.3.2.1 | On focus | [3.2.1](https://acessibilidade.tk/wcag/wcag21-pt-PT.html#on-focus) (A) |
+| 9.3.2.2 | On input | [3.2.2](https://acessibilidade.tk/wcag/wcag21-pt-PT.html#on-input) (A) |
+| 9.3.2.3 | Consistent navigation | [3.2.3](https://acessibilidade.tk/wcag/wcag21-pt-PT.html#consistent-navigation) (AA) |
+| 9.3.2.4 | Consistent identification | [3.2.4](https://acessibilidade.tk/wcag/wcag21-pt-PT.html#consistent-identification) (AA) |
+| 9.3.3.1 | Error identification | [3.3.1](https://acessibilidade.tk/wcag/wcag21-pt-PT.html#error-identification) (A) |
+| 9.3.3.2 | Labels or instructions | [3.3.2](https://acessibilidade.tk/wcag/wcag21-pt-PT.html#labels-or-instructions) (A) |
+| 9.3.3.3 | Error suggestion | [3.3.3](https://acessibilidade.tk/wcag/wcag21-pt-PT.html#error-suggestion) (AA) |
+| 9.3.3.4 | Error prevention (legal, financial, data) | [3.3.4](https://acessibilidade.tk/wcag/wcag21-pt-PT.html#error-prevention-legal-financial-data) (AA) |
+| 9.4.1.1 | Parsing | [4.1.1](https://acessibilidade.tk/wcag/wcag21-pt-PT.html#parsing) (A) |
+| 9.4.1.2 | Name, role, value | [4.1.2](https://acessibilidade.tk/wcag/wcag21-pt-PT.html#name-role-value) (A) |
+| 9.4.1.3 | Status messages | [4.1.3](https://acessibilidade.tk/wcag/wcag21-pt-PT.html#status-messages) (AA) [2.1] |
 
 ## 9.5 WCAG Conformance requirements
 
