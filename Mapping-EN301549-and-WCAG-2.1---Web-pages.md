@@ -1,11 +1,13 @@
-## Web sites - relationship between EN 301 549 and WCAG 2.1
+## Web pages - relationship between EN 301 549 and WCAG 2.1
+
+Note: Web Pages that conform to all of clauses 9.1 to 9.4, and the conformance requirements of clause 9.5, conform to WCAG 2.1 Level AA.
 
 - CS de A: 20 critérios de sucesso
-- CS de AA: 30 critérios de sucesso
-- WCAG 2.1 (critérios novos): 12 critérios de sucesso
-- Total conformidade AA: 50 critérios de sucesso
+- CS de AA: 30 success criteria
+- WCAG 2.1 (new criteria): 12 success criteria
+- Total conformance AA: 50 success criteria
 
-| Cláusula | Descrição | WCAG 2.1 |
+| Clause | Description | WCAG 2.1 |
 |:---------|:----------|:-----|
 | 9.1.1.1 | Non-text content | [1.1.1](https://acessibilidade.tk/wcag/wcag21-pt-PT.html#non-text-content) (A) |
 | 9.1.2.1 | Audio-only and video-only (pre-recorded) | [1.2.1](https://acessibilidade.tk/wcag/wcag21-pt-PT.html#audio-only-and-video-only-prerecorded) (A) |
@@ -57,3 +59,13 @@
 | 9.4.1.1 | Parsing | 4.1.1 (A) |
 | 9.4.1.2 | Name, role, value | 4.1.2 (A) |
 | 9.4.1.3 | Status messages | 4.1.3 (AA) [2.1] |
+
+## 9.5 WCAG Conformance requirements
+
+Where ICT is a web page, it shall satisfy all the following five WCAG 2.1 conformance requirements at Level 'AA':
+
+1. Conformance level 'AA'
+2. Full pages
+3. Complete processes
+4. Only Accessibility-Supported Ways of Using Technologies
+5. Non-interference
