@@ -10,7 +10,7 @@ Note: Web Pages that conform to all of clauses 9.1 to 9.4, and the conformance r
 | Clause | Description | WCAG 2.1 | Benefits |
 |:---------|:----------|:---------|:---------|
 | 9.1.1.1 | Non-text content | [1.1.1](https://acessibilidade.tk/wcag/wcag21-pt-PT.html#non-text-content) (A) | [Users](https://www.w3.org/WAI/WCAG21/Understanding/non-text-content.html#benefits) |
-| 9.1.2.1 | Audio-only and video-only (pre-recorded) | [1.2.1](https://acessibilidade.tk/wcag/wcag21-pt-PT.html#audio-only-and-video-only-prerecorded) (A) |
+| 9.1.2.1 | Audio-only and video-only (pre-recorded) | [1.2.1](https://acessibilidade.tk/wcag/wcag21-pt-PT.html#audio-only-and-video-only-prerecorded) (A) | [Users title="1.2.1"](https://www.w3.org/WAI/WCAG21/Understanding/audio-only-and-video-only-prerecorded.html#benefits) |
 | 9.1.2.2 | Captions (pre-recorded) | [1.2.2](https://acessibilidade.tk/wcag/wcag21-pt-PT.html#captions-prerecorded) (A) |
 | 9.1.2.3 | Audio description or media alternative (pre-recorded) | [1.2.3](https://acessibilidade.tk/wcag/wcag21-pt-PT.html#audio-description-or-media-alternative-prerecorded) (A) |
 | 9.1.2.4 | Captions (live) | [1.2.4](https://acessibilidade.tk/wcag/wcag21-pt-PT.html#captions-live) (AA) |
