@@ -1,4 +1,4 @@
-## Web pages - relationship between EN 301 549 and WCAG 2.1
+## Web sites - relationship between EN 301 549 and WCAG 2.1
 
 - CS de A: 20 critérios de sucesso
 - CS de AA: 30 critérios de sucesso
