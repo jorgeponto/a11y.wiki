@@ -7,9 +7,9 @@ Note: Web Pages that conform to all of clauses 9.1 to 9.4, and the conformance r
 - WCAG 2.1 (new criteria): 12 success criteria
 - Total conformance AA: 50 success criteria
 
-| Clause | Description | WCAG 2.1 |
-|:---------|:----------|:-----|
-| 9.1.1.1 | Non-text content | [1.1.1](https://acessibilidade.tk/wcag/wcag21-pt-PT.html#non-text-content) (A) |
+| Clause | Description | WCAG 2.1 | Benefits |
+|:---------|:----------|:---------|:---------|
+| 9.1.1.1 | Non-text content | [1.1.1](https://acessibilidade.tk/wcag/wcag21-pt-PT.html#non-text-content) (A) | [Users](https://www.w3.org/WAI/WCAG21/Understanding/non-text-content.html#benefits) |
 | 9.1.2.1 | Audio-only and video-only (pre-recorded) | [1.2.1](https://acessibilidade.tk/wcag/wcag21-pt-PT.html#audio-only-and-video-only-prerecorded) (A) |
 | 9.1.2.2 | Captions (pre-recorded) | [1.2.2](https://acessibilidade.tk/wcag/wcag21-pt-PT.html#captions-prerecorded) (A) |
 | 9.1.2.3 | Audio description or media alternative (pre-recorded) | [1.2.3](https://acessibilidade.tk/wcag/wcag21-pt-PT.html#audio-description-or-media-alternative-prerecorded) (A) |
