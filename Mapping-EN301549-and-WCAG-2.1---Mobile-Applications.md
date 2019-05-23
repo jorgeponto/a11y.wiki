@@ -1,8 +1,8 @@
 ## Mobile Applications - relationship between EN 301 549 and WCAG 2.1
 
 - Total = 52 clauses
-  - 35 clauses belongs to 'A';
-  - 17 clauses belongs to 'AA'.
+  - 35 clauses belongs to 'A'
+  - 17 clauses belongs to 'AA'
 
 | Clause | Description | WCAG 2.1 |
 |:---------|:----------|:-----|
