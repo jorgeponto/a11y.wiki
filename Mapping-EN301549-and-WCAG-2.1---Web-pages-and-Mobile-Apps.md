@@ -1,4 +1,4 @@
-## Web pages - relationship between EN 301 549 and WCAG 2.1
+## Web pages and mobile apps - relationship between EN 301 549 and WCAG 2.1
 
 Note: Web Pages that conform to all of clauses 9.1 to 9.4, and the conformance requirements of clause 9.5, conform to WCAG 2.1 Level AA.
 
