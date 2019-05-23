@@ -54,3 +54,9 @@
 | 11.3.3.4 |Error prevention (legal, financial, data) | |
 | 11.4.1.1.1 | Parsing (open functionality) | |
 | 11.4.1.2.1 | Name, role, value (open functionality) | |
+
+Comparing this list (apps) with the list of requirements to web sites, we have all SC except:
+- 2.4.1 Bypass blocks
+- 2.4.2 Page titled
+- 3.1.2 Language of parts
+- 4.1.3 Status messages
