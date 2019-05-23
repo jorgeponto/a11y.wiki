@@ -3,6 +3,7 @@
 - Total = 52 clauses
   - 35 clauses belongs to 'A'
   - 17 clauses belongs to 'AA'
+  - 12 clauses belongs to 2.1
 
 | Clause | Description | WCAG 2.1 |
 |:---------|:----------|:-----|
