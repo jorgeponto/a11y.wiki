@@ -5,7 +5,7 @@
 | Clause | Description | WCAG 2.1 |
 |:---------|:----------|:-----|
 | 11.1.1.1.1 | Non-text content (open functionality) | 1.1.1 (A) |
-| 11.1.1.1.2 | Non-text content (closed functionality) | 1.1.2 |
+| 11.1.1.1.2 | Non-text content (closed functionality) | 1.1.1 (A) |
 | 11.1.2.1.1 | Audio-only and video-only (pre-recorded - open functionality) | 1.2.1 (A) |
 | 11.1.2.1.2 | Audio-only and video-only (pre-recorded - closed functionality) | 1.2.1 (A) |
 | 11.1.2.2 | Captions (pre-recorded) | 1.2.2 (A) |
