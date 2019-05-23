@@ -1,6 +1,6 @@
 ## Mobile Applications - relationship between EN 301 549 and WCAG 2.1
 
-| Cláusula | Descrição | WCAG 2.1 |
+| Clause | Description | WCAG 2.1 |
 |:---------|:----------|:-----|
 | 11.1.1.1.1 | Non-text content (open functionality) | |
 | 11.1.1.1.2 | Non-text content (closed functionality) | |
@@ -19,3 +19,38 @@
 | 11.1.4.1 | Use of colour | |
 | 11.1.4.2 | Audio control | |
 | 11.1.4.3 | Contrast (minimum) | |
+| 11.1.4.4.1 | Resize text (open functionality) | |
+| 11.1.4.4.2 | Resize text (closed functionality) | |
+| 11.1.4.5.1 | Images of text (open functionality) | |
+| 11.1.4.10.1 | Reflow (open functionality) | |
+| 11.1.4.10.2 | Reflow (closed functionality) | |
+| 11.1.4.11 | Non-text contrast | |
+| 11.1.4.12 | Text spacing | |
+| 11.1.4.13 | Content on hover or focus | |
+| 11.2.1.1.1 | Keyboard (open functionality) | |
+| 11.2.1.1.2 | Keyboard (closed functionality) | |
+| 11.2.1.2 | No keyboard trap | |
+| 11.2.1.4.1 | Character key shortcuts (open functionality) | |
+| 11.2.1.4.2 | Character key shortcuts (closed functionality) | |
+| 11.2.2.1 | Timing adjustable | |
+| 11.2.2.2 | Pause, stop, hide | |
+| 11.2.3.1 | Three flashes or below threshold | |
+| 11.2.4.3 | Focus order | |
+| 11.2.4.4 | Link purpose (in context) | |
+| 11.2.4.6 | Headings and labels | |
+| 11.2.4.7 | Focus visible | |
+| 11.2.5.1 | Pointer gestures | |
+| 11.2.5.2 | Pointer cancellation | |
+| 11.2.5.3 | Label in name | |
+| 11.2.5.4 | Motion actuation | |
+| 11.3.1.1.1 | Language of software (open functionality) | |
+| 11.3.1.1.2 | Language of software (closed functionality) | |
+| 11.3.2.1 | On focus | |
+| 11.3.2.2 | On input | |
+| 11.3.3.1.1 | Error identification (open functionality) | |
+| 11.3.3.1.2 | Error Identification (closed functionality) | |
+| 11.3.3.2 | Labels or instructions | |
+| 11.3.3.3 | Error suggestion | |
+| 11.3.3.4 |Error prevention (legal, financial, data) | |
+| 11.4.1.1.1 | Parsing (open functionality) | |
+| 11.4.1.2.1 | Name, role, value (open functionality) | |
