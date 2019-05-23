@@ -1,5 +1,7 @@
 ## Mobile Applications - relationship between EN 301 549 and WCAG 2.1
 
+- Total = 52 clauses
+
 | Clause | Description | WCAG 2.1 |
 |:---------|:----------|:-----|
 | 11.1.1.1.1 | Non-text content (open functionality) | |
