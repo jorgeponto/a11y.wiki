@@ -1,5 +1,4 @@
-# Mapeamento EN 301 549 e WCAG 2.1
-## Páginas Web - relação EN 301 549 e WCAG 2.1
+## Web pages - relationship between EN 301 549 and WCAG 2.1
 
 - CS de A: 20 critérios de sucesso
 - CS de AA: 30 critérios de sucesso
