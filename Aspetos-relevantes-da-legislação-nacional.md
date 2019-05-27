@@ -104,4 +104,4 @@ Na construção da Declaração de Acessibilidade, a AMA, teve em atenção o [m
 
 No caso português optou-se por se criar uma *Declaração de Acessibilidade e Usabilidade* por cada sítio Web ou aplicação móvel.
 
-- [Modelo da Declaração de Acessibilidade e Usabilidade](http://acessibilidade.tk/a11y/a11y-modelo-pt-input) --- nota edição: a declaração ainda não foi aprovada formalmente. 
+- [Modelo da Declaração de Acessibilidade e Usabilidade](http://acessibilidade.tk/a11y/a11y-modelo-pt-output) --- nota edição: a declaração ainda não foi aprovada formalmente. 
