@@ -9,7 +9,7 @@ Note: Web Pages that conform to all of clauses 9.1 to 9.4, and the conformance r
 
 | Clause | Description | WCAG 2.1 | Benefits |
 |:---------|:----------|:---------|:---------|
-| 9.1.1.1 | Non-text content | [1.1.1](https://acessibilidade.tk/wcag/wcag21-pt-PT.html#non-text-content) (A) | [Users](https://www.w3.org/WAI/WCAG21/Understanding/non-text-content.html#benefits "1.1.1") |
+| 9.1.1.1 | Non-text content | [1.1.1](https://acessibilidade.tk/wcag/wcag21-pt-PT.html#non-text-content) (A) | [Users](https://www.w3.org/WAI/WCAG21/Understanding/non-text-content.html#benefits "1.1.1") WVp LVp WHp LHs LCs Ps |
 | 9.1.2.1 | Audio-only and video-only (pre-recorded) | [1.2.1](https://acessibilidade.tk/wcag/wcag21-pt-PT.html#audio-only-and-video-only-prerecorded) (A) | [Users](https://www.w3.org/WAI/WCAG21/Understanding/audio-only-and-video-only-prerecorded.html#benefits "1.2.1") |
 | 9.1.2.2 | Captions (pre-recorded) | [1.2.2](https://acessibilidade.tk/wcag/wcag21-pt-PT.html#captions-prerecorded) (A) | [Users](https://www.w3.org/WAI/WCAG21/Understanding/captions-prerecorded.html#benefits "1.2.2") |
 | 9.1.2.3 | Audio description or media alternative (pre-recorded) | [1.2.3](https://acessibilidade.tk/wcag/wcag21-pt-PT.html#audio-description-or-media-alternative-prerecorded) (A) | [Users](https://www.w3.org/WAI/WCAG21/Understanding/audio-description-or-media-alternative-prerecorded.html#benefits "1.2.3")
