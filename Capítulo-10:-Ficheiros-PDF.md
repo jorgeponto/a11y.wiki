@@ -12,11 +12,11 @@ conteúdo do capítulo:
 
 ## Introdução
 
-Criado em 1993, o PDF é o formato mais utilizado em todo o mundo. De acordo com a PDF Association, todos os dias são criados no Google Drive cerca de 73 milhões de ficheiros PDF. Na Administração Pública Portuguesa a generalidade da documentação online encontra-se em formato PDF. Falar-se em acessibilidade sem se analisar a forma como os ficheiros PDF respondem aos requisitos de acessibilidade é deixar de parte um volume considerável de conteúdos que, ainda por cima, são dos mais apetecíveis pela procura dos utilizadores.
+Criado em 1993, o PDF é o formato mais utilizado em todo o mundo. De acordo com a PDF Association, todos os dias são criados no Google Drive cerca de 73 milhões de ficheiros PDF. Na Administração Pública Portuguesa a generalidade da documentação online encontra-se em formato PDF. Falar-se em acessibilidade sem se analisar a forma como os ficheiros PDF respondem aos requisitos de acessibilidade é deixar de parte um volume considerável de conteúdos digitais.
 
 ## Racional
 
-A preservação do texto, da imagem e da estrutura do documento são 3 aspetos essenciais para a sua acessibilidade. Sempre que possível deve garantir que estes 3 elementos são manuseáveis pelas diferentes tecnologias, nomeadamente as tecnologias de apoio. Nos 10 aspetos críticos, optámos por, no mínimo, preservar e garantir a acessibilidade de um destes elementos - o texto.  
+A preservação do texto, da imagem e da estrutura do documento são 3 aspetos essenciais para a sua acessibilidade. Sempre que possível deve garantir que estes 3 elementos são manuseáveis pelas diferentes tecnologias, nomeadamente as tecnologias de apoio usadas por pessoas com deficiência no acesso à informação digital. Na <em lang="en">checklist</em> dos 10 aspetos críticos, optámos por, no mínimo, verificar a preservação e a garantia da acessibilidade de um destes elementos: o texto.  
 
 ## Checklist
 
