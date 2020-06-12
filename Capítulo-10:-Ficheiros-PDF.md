@@ -12,7 +12,7 @@ conteúdo do capítulo:
 
 ## Introdução
 
-Criado em 1997, o PDF é o formato mais utilizado em todo o mundo. De acordo com a PDF Association, todos os dias são criados no Google Drive cerca de 73 milhões de ficheiros PDF. Na Administração Pública Portuguesa a generalidade da documentação online encontra-se em formato PDF. Falar-se em acessibilidade sem se analisar a forma como os ficheiros PDF respondem aos requisitos de acessibilidade é deixar de parte um volume considerável de conteúdos que, ainda por cima, são dos mais apetecíveis pela procura dos utilizadores.
+Criado em 1993, o PDF é o formato mais utilizado em todo o mundo. De acordo com a PDF Association, todos os dias são criados no Google Drive cerca de 73 milhões de ficheiros PDF. Na Administração Pública Portuguesa a generalidade da documentação online encontra-se em formato PDF. Falar-se em acessibilidade sem se analisar a forma como os ficheiros PDF respondem aos requisitos de acessibilidade é deixar de parte um volume considerável de conteúdos que, ainda por cima, são dos mais apetecíveis pela procura dos utilizadores.
 
 ## Racional
 
