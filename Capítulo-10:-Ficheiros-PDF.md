@@ -6,7 +6,7 @@ conteúdo do capítulo:
 - [Racional do ponto de verificação](#Racional-do-ponto-de-verificação)
 - [Checklist](#Checklist)
 - [Procedimento de teste](#Procedimento-de-teste)
-- [Aconselhamos a ir mais longe, consultando]()
+- [Aconselhamos a ir mais longe, consultando](#aconselhamos-a-ir-mais-longe-consultando)
 ## Introdução
 
 Criado em 1993, o PDF é o formato mais utilizado em todo o mundo. De acordo com a PDF Association, todos os dias são criados no Google Drive cerca de 73 milhões de ficheiros PDF. Na Administração Pública Portuguesa a generalidade da documentação online encontra-se em formato PDF. Falar-se em acessibilidade sem se analisar a forma como os ficheiros PDF respondem aos requisitos de acessibilidade é deixar de parte um volume considerável de conteúdos digitais.
