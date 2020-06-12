@@ -48,5 +48,5 @@ Se a situação 4 for verdadeira então o seu documento PDF vai ao encontro do r
 ## Aconselhamos a ir mais longe, consultando
 
 - [As "Técnicas para PDF"](https://www.w3.org/WAI/WCAG21/Techniques/#pdf) do documento <em lang="en">[Techniques for WCAG 2.1](https://www.w3.org/WAI/WCAG21/Techniques/)</em>.
-- [Create and verify PDF accessibility - Acrobat Pro](  https://helpx.adobe.com/acrobat/using/create-verify-pdf-accessibility.html#make_PDFs_accessible).
+- [Create and verify PDF accessibility - Acrobat Pro](#).
 - [Adobe Accessibility](https://www.adobe.com/accessibility/products/acrobat.html).
