@@ -7,7 +7,7 @@ conteúdo do capítulo:
 - [Requisitos a cumprir](#requisitos-a-cumprir)
 - [Avaliação](#avaliação)
   - [Procedimento de teste](#Procedimento-de-teste)
-  - [Ferramentas de validação][#ferramentas-de-validação]
+  - [Ferramentas de validação](#ferramentas-de-validação)
 - [Checklist](#Checklist)
 
 ## Introdução
