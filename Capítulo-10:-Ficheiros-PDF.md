@@ -4,17 +4,14 @@ conteúdo do capítulo:
 
 - [Introdução](#Introdução)
 - [Racional do ponto de verificação](#Racional-do-ponto-de-verificação)
-- [Requisitos a cumprir](#Requisitos-a-cumprir)
-- [Avaliação](#Avaliação)
-  - [Procedimento de teste](#Procedimento-de-teste)
-  - [Ferramentas de validação](#Ferramentas-de-validação)
 - [Checklist](#Checklist)
-
+- [Procedimento de teste](#Procedimento-de-teste)
+- [Aconselhamos a ir mais longe, consultando]()
 ## Introdução
 
 Criado em 1993, o PDF é o formato mais utilizado em todo o mundo. De acordo com a PDF Association, todos os dias são criados no Google Drive cerca de 73 milhões de ficheiros PDF. Na Administração Pública Portuguesa a generalidade da documentação online encontra-se em formato PDF. Falar-se em acessibilidade sem se analisar a forma como os ficheiros PDF respondem aos requisitos de acessibilidade é deixar de parte um volume considerável de conteúdos digitais.
 
-## Racional
+## Racional do ponto de verificação
 
 A preservação do texto, da imagem e da estrutura do documento são 3 aspetos essenciais para a sua acessibilidade. Sempre que possível deve garantir que estes 3 elementos são manuseáveis pelas diferentes tecnologias, nomeadamente as tecnologias de apoio usadas por pessoas com deficiência no acesso à informação digital. Na <em lang="en">checklist</em> dos 10 aspetos críticos, optámos por, no mínimo, verificar a preservação e a garantia da acessibilidade de um destes elementos: o texto.  
 
