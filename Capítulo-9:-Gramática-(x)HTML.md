@@ -16,7 +16,7 @@ No presente capítulo apenas abordamos a validação de páginas que se apresent
 
 ## Racional do ponto de verificação
 
-A existência de erros provoca geralmente problemas difíceis de determinar o seu real impacto. Mesmo erros, aparentemente simples, como o fechar incorretamente uma tag de HTML pode ter um impacto significativo. É bom saber que os navegadores Web fazem limpeza de código antes de apresentarem a página ao utilizador mas que cada fabricante o faz de forma diferente. Muitas vezes, os problemas de informação que se apresenta de forma inconsistente em diferentes navegadores Web tem a sua explicação em erros de sintaxe que ninguém validou.
+A existência de erros provoca geralmente problemas difíceis de determinar o seu real impacto na tecnologia, principalmente ao nível dos navegadores Web e das tecnologias de apoio. Por favor, não se refugiem na expressão muito propalada pelos fornecedores, nomeadamente de gestores de conteúdos, de dizer "não, não seguimos o padrão mas isto não tem impacto". Mesmo erros, aparentemente simples, como o fechar incorretamente uma tag de HTML pode ter um impacto significativo. É bom saber que os navegadores Web fazem limpeza de código antes de apresentarem a página ao utilizador mas que cada fabricante o faz de forma diferente. Muitas vezes, os problemas de informação que se apresenta de forma inconsistente em diferentes navegadores Web tem a sua explicação em erros de sintaxe que ninguém validou.
 
 ## Requisitos
 
