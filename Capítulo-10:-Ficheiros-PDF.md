@@ -3,11 +3,11 @@ voltar ao [sumário](https://github.com/jorgeponto/a11y/wiki/)
 conteúdo do capítulo:
 
 - [Introdução](#Introdução)
-- [Racional do ponto de verificação](#Racional-do-ponto-de-verificação)
+- [Racional do ponto de verificação](#racional-do-ponto-de-verificação)
 - [Requisitos a cumprir](#requisitos-a-cumprir)
-- [Avaliação](#avaliacao)
+- [Avaliação](#avaliação)
   - [Procedimento de teste](#Procedimento-de-teste)
-  - [Ferramentas de validação][#ferramentas-de-validacao]
+  - [Ferramentas de validação][#ferramentas-de-validação]
 - [Checklist](#Checklist)
 
 ## Introdução
@@ -39,7 +39,7 @@ O conjunto das 23 técnicas e respetivos procedimentos de teste disponíveis no 
 
 Se a condição 4 for verdadeira então o seu documento PDF vai ao encontro dos requisitos constantes da Checklist dos 10 aspetos críticos de acessibilidade funcional.
 
-### Ferramentas
+### Ferramentas de validação
 
 A Adobe disponibiliza um conjunto de ferramentas para validação dos ficheiros em formato PDF.
 
