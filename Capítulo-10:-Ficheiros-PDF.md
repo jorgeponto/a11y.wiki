@@ -4,7 +4,7 @@ conteúdo do capítulo:
 
 - [Introdução](#Introdução)
 - [Racional do ponto de verificação](#racional-do-ponto-de-verificação)
-- [Requisitos a cumprir](#requisitos-a-cumprir)
+- [Requisitos WCAG 2.1](#requisitos-wcag-21)
 - [Avaliação](#avaliação)
   - [Procedimento de teste](#Procedimento-de-teste)
   - [Ferramentas de validação](#ferramentas-de-validação)
