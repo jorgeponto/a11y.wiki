@@ -12,31 +12,16 @@ conteúdo do capítulo:
 
 ## Introdução
 
-Análises levadas a cabo pela Unidade ACESSO da UMIC, efetuados em 2009, constataram que das 100 páginas mais procuradas no Google em sítios Web da Administração Pública Portuguesa, cerca de 90 eram documentos em formato PDF. Falar-se em acessibilidade sem se analisar a forma como os ficheiros PDF respondem aos requisitos de acessibilidade é deixar de parte um volume considerável de conteúdos que, ainda por cima, são dos mais apetecíveis pela procura dos utilizadores. 
+Criado em 1997, o PDF é o formato mais utilizado em todo o mundo. De acordo com a PDF Association, todos os dias são criados no Google Drive cerca de 73 milhões de ficheiros PDF. Na Administração Pública Portuguesa a generalidade da documentação online encontra-se em formato PDF. Falar-se em acessibilidade sem se analisar a forma como os ficheiros PDF respondem aos requisitos de acessibilidade é deixar de parte um volume considerável de conteúdos que, ainda por cima, são dos mais apetecíveis pela procura dos utilizadores.
 
 ## Racional
 
-É geralmente em PDF que os organismos da Administração Pública colocam os mais diversos tipos de documentos. O formato HTML é, ainda hoje, usado como meio de chegar aos documentos e não como forma de formatar os próprios documentos. A metáfora da página A4, típica do formato analógico, prevalece ainda no digital.
-
-## Requisitos a cumprir
-
-[Consulte "Técnicas para PDF"](https://www.w3.org/WAI/WCAG21/Techniques/#pdf) do documento <em lang="en">[Techniques for WCAG 2.1](https://www.w3.org/WAI/WCAG21/Techniques/)</em>.
-
-## Avaliação
-
-### Procedimento de teste
-
-1. Abra o ficheiro PDF com o Adobe Acrobat Reader ou outra aplicação compatível (p.e. o Preview do macOS);
-2. Use a função "Selecionar tudo" e use o comando "copiar";
-3. Abra o Notepad ou Editor de Texto (de preferência sem estilos ativos) e cole o conteúdo copiado em 2;
-4. Se conseguir ler o texto, se a ordem do mesmo fizer sentido, se o mesmo não surgir com palavras coladas e se os carateres não surgirem apagados ou com carateres estranhos.
-
-Se a situação 4 ocorrer então é porque o seu PDF, pelo menos, consegue interoperar texto. Aconselhamos a [consultar "Técnicas para PDF"](https://www.w3.org/WAI/WCAG21/Techniques/#pdf) do documento <em lang="en">[Techniques for WCAG 2.1](https://www.w3.org/WAI/WCAG21/Techniques/)</em>.
+A preservação do texto, da imagem e da estrutura do documento são 3 aspetos essenciais para a sua acessibilidade. Sempre que possível deve garantir que estes 3 elementos são manuseáveis pelas diferentes tecnologias, nomeadamente as tecnologias de apoio. Nos 10 aspetos críticos, optámos por, no mínimo, preservar e garantir a acessibilidade de um destes elementos - o texto.  
 
 ## Checklist
 
 <table>
-<caption>Lista de verificação para <strong>ficheiros PDF</strong></caption>
+<caption>10. <strong>ficheiros PDF</strong></caption>
  <tr>
   <th align="left">verifique se:</th>
   <th>sim</th>
@@ -50,3 +35,16 @@ Se a situação 4 ocorrer então é porque o seu PDF, pelo menos, consegue inter
   <td></td>
  </tr>
 </table>
+
+## Procedimento de teste
+
+1. Abra o ficheiro PDF com o Adobe Acrobat Reader
+2. Use a função "Selecionar tudo" e use o opção "copiar"
+3. Abra o Notepad ou Editor de Texto (de preferência sem estilos ativos) e cole o conteúdo copiado em 2
+4. Verifique se consegue ler o texto, se a ordem do mesmo faz sentido, se as palavras não surgem coladas e se não surgem caracteres estranhos ou apagados.
+
+Se a situação 4 for verdadeira então o seu documento PDF vai ao encontro do requisito 10. Ficheiros PDF.
+
+## Aconselhamos a ir mais longe, consultando
+
+- [As "Técnicas para PDF"](https://www.w3.org/WAI/WCAG21/Techniques/#pdf) do documento <em lang="en">[Techniques for WCAG 2.1](https://www.w3.org/WAI/WCAG21/Techniques/)</em>.
