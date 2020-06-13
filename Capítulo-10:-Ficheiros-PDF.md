@@ -64,7 +64,7 @@ A Adobe disponibiliza um conjunto de ferramentas para validação dos ficheiros 
   <td></td>
 </tr>
 <tr>
-<td><img width="100" style="float:left;" alt="" src="https://selo.usabilidade.gov.pt/img/selos/prata/Prata_acessibilidade_10_Ficheiros_PDF/01_ficheirospdf.svg">
+<td colspan="3"><img width="100" alt="" src="https://selo.usabilidade.gov.pt/img/selos/prata/Prata_acessibilidade_10_Ficheiros_PDF/01_ficheirospdf.svg">
 Os ficheiros PDF devem ter o seu texto inteiramente extraível para que se possa passar o respetivo conteúdo para um processador de texto sem perda de informação.</td>
 <td></td>
 <td></td>
