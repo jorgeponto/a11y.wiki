@@ -1,14 +1,3 @@
-voltar ao [sumário](https://github.com/jorgeponto/a11y/wiki/)
-
-conteúdo do capítulo:
-
-- [Introdução](#Introdução)
-- [Racional do ponto de verificação](#racional-do-ponto-de-verificação)
-- [Requisitos WCAG 2.1](#requisitos-wcag-21)
-- [Avaliação](#avaliação)
-  - [Procedimento de teste](#Procedimento-de-teste)
-  - [Ferramentas de validação](#ferramentas-de-validação)
-- [Checklist 10 aspetos críticos de acessibilidade funcional](#checklist-10-aspetos-críticos-de-acessibilidade-funcional)
 
 ## Introdução
 
