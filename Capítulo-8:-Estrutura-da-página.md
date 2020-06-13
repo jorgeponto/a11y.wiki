@@ -59,18 +59,6 @@ conteúdo do capítulo:
   </td>
  </tr>
  <tr>
-  <td>8.3 Quando se retira a CSS, deve ser possível reconhecer a semântica dos diversos elementos</td>
-  <td></td>
-  <td></td>
-  <td></td>
- </tr>
- <tr>
-  <td colspan="4">
-   <img width="100" alt="" src="https://selo.usabilidade.gov.pt/img/selos/prata/Prata_acessibilidade_8_Estrutura_Pagina/03_estruturapagina.svg">
-   <p>Os elementos que estruturam o conteúdo devem estar semanticamente bem estruturados, usando os elementos de HTML apropriados a cada tipo de conteúdo, como títulos, parágrafos, listas, ...</p>
-  </td>
- </tr>
- <tr>
   <td>8.4 Quando se retira a CSS, a informação relevante permanece visível</td>
   <td></td>
   <td></td>
