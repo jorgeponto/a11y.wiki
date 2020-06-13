@@ -16,11 +16,11 @@ No presente capítulo apenas abordamos a validação de páginas que se apresent
 
 ## Racional do ponto de verificação
 
-A existência de erros provoca, não raras as vezes, problemas difíceis de determinar. Qual o real impacto de um erro HTML na apresentação da informação por parte de um navegador Web e na leitura de um leitor de ecrã? Mesmo erros, aparentemente simples, como o fechar incorreto de uma tag de HTML pode ter um impacto significativo. É bom saber que os navegadores Web fazem limpeza de código antes de apresentarem a página ao utilizador mas que cada fabricante o faz de forma diferente. Muitas vezes, os problemas de informação que se apresenta de forma inconsistente em diferentes navegadores Web tem a sua explicação em erros de sintaxe que ninguém validou. Por favor, não se refugie na expressão muito propalada pelos fornecedores, nomeadamente de gestores de conteúdos, "não, não seguimos o padrão mas isto não tem impacto". Se há uma gramática de programação a seguir, siga-se a gramática! 
+A existência de erros provoca, não raras as vezes, problemas difíceis de determinar. Qual o real impacto de um erro HTML na apresentação da informação num navegador Web ou num leitor de ecrã? Mesmo erros, aparentemente simples, como o fechar incorreto de uma tag de HTML pode ter um impacto significativo. É bom saber que os navegadores Web fazem limpeza de código antes de apresentarem a página ao utilizador e que cada fabricante usa os seus próprios algoritmos para o fazer. Isto justifica, em parte, as diferenças de apresentação de navegador para navegador. Por favor, não se refugie na expressão muito propalada pelos fornecedores, nomeadamente de gestores de conteúdos, "não, não seguimos o padrão HTML mas isso não tem impacto". Se há uma gramática de programação a seguir, siga-se a gramática! É assim na língua portuguesa, deverá ser assim na linguagem HTML.
 
-## Requisitos
+## Requisitos WCAG 2.1 aplicáveis
 
-A escrita correta em conformidade para com as especificações correspondentes à versão de (x)HTML (`<!Doctype>`) contribui para que os conteúdos se apresentem mais robustos. 
+A escrita correta em conformidade para com as especificações correspondentes à versão de (x)HTML (`<!Doctype>`) contribui para que os conteúdos se apresentem mais robustos (i.e. mais interoperáveis com os diferentes dispositivos e softwares de visualização e leitura). O 4º princípio das WCAG 2.1 tem precisamente o título de *robusto*.
 
 <blockquote>
 
@@ -40,7 +40,7 @@ Maximize a compatibilidade para com os agentes de utilizador atuais e futuros, i
 
 </blockquote>
 
-Dentro da diretriz 4.1, um dos critérios de sucesso, o 4.1.1, é dedicado á análise sintática de linguagens de marcação como é o caso do (x)HTML.
+E, incorporado na diretriz 4.1, está o critério de sucesso 4.1.1 que é dedicado á análise sintática de linguagens de marcação, do qual o (x)HTML faz parte.
 
 <blockquote>
 
@@ -53,7 +53,7 @@ Um início ou fim de <em lang="en">tags</em> em que falte um caráter crítico d
 
 </blockquote>
 
-## Avaliação
+## Avaliação do requisito constante na checklist 10 aspetos críticos de acessibilidade funcional
 
 ### Procedimento de teste
 
@@ -61,7 +61,7 @@ A validação aqui proposta, compara a marcação usada na edição das páginas
 
 O procedimento de teste referenciado, por exemplo na técnica G134 - Validação de páginas Web, para tecnologias HTML, é bastante simples:
 
-1. submeta cada uma das páginas a um validador de HTML;
+1. submeta cada uma das páginas a um validador de HTML (p.e. https://validator.w3.org);
 2. verifique se não existem erros de validação.
 
 Se o passo 2 é verdadeiro, então o critério passa.
@@ -75,9 +75,7 @@ O W3C disponibiliza um validador de HTML - <em lang="en">Markup Validation Servi
 
 - [https://validator.w3.org](https://validator.w3.org).
 
-Basta colocar o URL da página pretendida e o validador devolve um relatório.
-
-## Checklist
+## Checklist "10 aspetos críticos de acessibilidade funcional"
 
 <table>
 <caption>Lista de verificação à <strong>sintaxe de (x)HTML</strong></caption>
