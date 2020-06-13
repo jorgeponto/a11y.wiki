@@ -4,11 +4,11 @@ conteúdo do capítulo:
 
 - [Introdução](#Introdução)
 - [Racional do ponto de verificação](#racional-do-ponto-de-verificação)
-- [Requisitos WCAG 2.1](#requisitos-wcag-21)
-- [Avaliação](#avaliação)
+- [Requisitos WCAG 2.1 aplicáveis](#requisitos-wcag-21-aplicáveis)
+- [Avaliação do requisito constante na Checklist "10 aspetos críticos de acessibilidade funcional"](#avaliação-do-requisito-constante-na-checklist-10-aspetos-cr%C3%ADticos-de-acessibilidade-funcional)
   - [Procedimento de teste](#Procedimento-de-teste)
   - [Ferramentas de validação](#ferramentas-de-validação)
-- [Checklist 10 aspetos críticos de acessibilidade funcional](#checklist-10-aspetos-críticos-de-acessibilidade-funcional)
+- [Checklist "10 aspetos críticos de acessibilidade funcional"](#checklist-10-aspetos-cr%C3%ADticos-de-acessibilidade-funcional)
 
 ## Introdução
 
@@ -18,7 +18,7 @@ Criado em 1993, o PDF é o formato mais utilizado em todo o mundo. De acordo com
 
 A preservação do texto, da imagem e da estrutura do documento são 3 aspetos essenciais para a sua acessibilidade. Sempre que possível deve garantir que estes 3 elementos são manuseáveis pelas diferentes tecnologias, nomeadamente as tecnologias de apoio usadas por pessoas com deficiência no acesso à informação digital. Na <em lang="en">checklist</em> dos 10 aspetos críticos, optámos por, no mínimo, verificar a preservação e a garantia da acessibilidade de um destes elementos: o texto.  
 
-## Requisitos WCAG 2.1
+## Requisitos WCAG 2.1 aplicáveis
 
 As Diretrizes de Acessibilidade para Conteúdo Web (WCAG 2.1) aplicam-se a qualquer tipo de tecnologia de edição de conteúdos digitais, mesmo que não sejam tecnologias desenvolvidas pelo W3C. É o caso do PDF da Adobe.
 
@@ -28,7 +28,7 @@ A própria Adobe disponibiliza um [mapeamento entre o seu padrão para o PDF - o
 
 O conjunto das 23 técnicas e respetivos procedimentos de teste disponíveis no documento das Técnicas para as WCAG 2.1, do W3C, parecem-nos mais fáceis de seguir.
 
-## Avaliação
+## Avaliação do requisito constante na Checklist "10 aspetos críticos de acessibilidade funcional"
 
 ### Procedimento de teste
 
@@ -47,7 +47,7 @@ A Adobe disponibiliza um conjunto de ferramentas para validação dos ficheiros 
 - <em lang="en">[Check Accessibility of PDFs](https://helpx.adobe.com/acrobat/using/create-verify-pdf-accessibility.html#check_accessibility_of_PDFs)</em>.
 - <em lang="en">[Adobe Accessibility](https://www.adobe.com/accessibility/products/acrobat.html)</em>.
 
-## Checklist 10 aspetos críticos de acessibilidade funcional
+## Checklist "10 aspetos críticos de acessibilidade funcional"
 
 <table>
 <caption>10. <strong>ficheiros PDF</strong></caption>
