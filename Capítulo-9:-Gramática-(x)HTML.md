@@ -5,7 +5,7 @@ conteúdo do capítulo:
 - [Introdução](#Introdução)
 - [Racional do ponto de verificação](#racional-do-ponto-de-verificação)
 - [Requisitos WCAG 2.1](#requisitos-wcag-21)
-- [Avaliação do requisito constante na checklist 10 aspetos críticos de acessibilidade funcional](#avaliação-do-requisito-constante-na-checklist-10-aspetos-cr%C3%ADticos-de-acessibilidade-funcional)
+- [Avaliação do requisito constante na Checklist "10 aspetos críticos de acessibilidade funcional"](#avaliação-do-requisito-constante-na-checklist-10-aspetos-cr%C3%ADticos-de-acessibilidade-funcional)
   - [Procedimento de teste](#Procedimento-de-teste)
   - [Ferramentas de validação](#ferramentas-de-validação)
 - [Checklist "10 aspetos críticos de acessibilidade funcional"](#checklist-10-aspetos-cr%C3%ADticos-de-acessibilidade-funcional)
@@ -53,7 +53,7 @@ Um início ou fim de <em lang="en">tags</em> em que falte um caráter crítico d
 
 </blockquote>
 
-## Avaliação do requisito constante na checklist 10 aspetos críticos de acessibilidade funcional
+## Avaliação do requisito constante na Checklist "10 aspetos críticos de acessibilidade funcional"
 
 ### Procedimento de teste
 
