@@ -78,17 +78,23 @@ O W3C disponibiliza um validador de HTML - <em lang="en">Markup Validation Servi
 ## Checklist "10 aspetos críticos de acessibilidade funcional"
 
 <table>
-<caption>Lista de verificação à <strong>sintaxe de (x)HTML</strong></caption>
+<caption>9 - Sintaxe de HTML</caption>
  <tr>
-  <th align="left">verifique se:</th>
+  <th>verifique se:</th>
   <th>sim</th>
   <Th>não</th>
   <th><abbr title="não aplicável">n.a</abbr></th>
  </tr>
  <tr>
-  <td>a) a página não tem erros de (x)HTML?</td>
+  <td>9.1 A página apresenta-se sem erros de (x)HTML</td>
   <td></td>
   <td></td>
   <td></td>
+ </tr>
+ <tr>
+  <td colspan="4">
+   <img width="100" alt="" src="https://selo.usabilidade.gov.pt/img/selos/prata/Prata_acessibilidade_9_Sintaxe_HTML/01_sintaxehtml.svg">
+   <p>A página não deve apresentar erros de sintaxe de (x)HTML.</p>
+  </td>
  </tr>
 </table>
