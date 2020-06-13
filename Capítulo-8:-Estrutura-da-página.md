@@ -49,7 +49,7 @@ O 4º aspeto a analisar (8.4) apresenta um aspeto que é mais recente no uso das
 </html>
 ```
 
-Por último, este ponto de verificação contempla a análise da existência de tabelas layout (8.5). Não é que as mesmas sejam determinantemente proíbidas mas recomenda-se a não usar o elemento de HTML <table> para efeitos de tabelas layout de páginas.
+Por último, este ponto de verificação contempla a análise da existência de tabelas layout (8.5). Não é que as mesmas sejam determinantemente proíbidas mas recomenda-se a não usar o elemento de HTML `<table>` para efeitos de tabelas layout de páginas.
 
 ## Requisitos WCAG 2.1 aplicáveis
 
