@@ -50,17 +50,23 @@ A Adobe disponibiliza um conjunto de ferramentas para validação dos ficheiros 
 ## Checklist "10 aspetos críticos de acessibilidade funcional"
 
 <table>
-<caption>10. <strong>ficheiros PDF</strong></caption>
+<caption>10. Ficheiros PDF</caption>
  <tr>
-  <th align="left">verifique se:</th>
+  <th>Verifique se:</th>
   <th>sim</th>
   <th>não</th>
   <th><abbr title="não aplicável">n.a</abbr></th>
  </tr>
  <tr>
-  <td>a) Usando a aplicação <em lang="en">Adobe Reader</em>, é possível efetuar uma cópia do documento PDF e passar o respetivo conteúdo para um processador de texto sem perda de informação?</td>
+  <td>10.1 Nos ficheiros PDF é possível, no mínimo, extrair o conteúdo textual para formato TXT</td>
   <td></td>
   <td></td>
   <td></td>
- </tr>
+</tr>
+<tr>
+<td><img style="width: 100; display:block" alt="" src="https://selo.usabilidade.gov.pt/img/selos/prata/Prata_acessibilidade_10_Ficheiros_PDF/01_ficheirospdf.svg">
+Os ficheiros PDF devem ter o seu texto inteiramente extraível para que se possa passar o respetivo conteúdo para um processador de texto sem perda de informação.</td>
+<td></td>
+<td></td>
+</tr>
 </table>
