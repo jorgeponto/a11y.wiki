@@ -8,7 +8,7 @@ conteúdo do capítulo:
 - [Avaliação](#avaliação)
   - [Procedimento de teste](#Procedimento-de-teste)
   - [Ferramentas de validação](#ferramentas-de-validação)
-- [Checklist 10 aspetos críticos de acessibilidade funcional](#checklist-10-aspetos-críticos-de-acessibilidade-funcional)
+- [Checklist "10 aspetos críticos de acessibilidade funcional"](#checklist-10-aspetos-cr%C3%ADticos-de-acessibilidade-funcional)
 
 ## Introdução
 
