@@ -59,6 +59,10 @@ Por último, este ponto de verificação contempla a análise da existência de 
 
 ### Ferramentas de validação
 
+Para a análise da Estrutura da página recomendamos que instale no seu navegador Web a <em lang="en">Web Developer Toolbar</em>: 
+
+- [Web Developer Toolbar](https://chrispederick.com/work/web-developer/), por Chris Pederick. Inclui várias transformações rápidas das páginas úteis à observação de práticas de acessibilidade. Disponível para Chrome, Firefox e Opera.
+
 ## Checklist "10 aspetos críticos de acessibilidade funcional"
 
 <table>
