@@ -57,6 +57,23 @@ Por último, este ponto de verificação contempla a análise da existência de 
 
 ### Procedimento de teste
 
+Instale previamente a "Web Developer Toolbar" que se encontra referenciada em Ferramentas.
+
+Para a análise do 8.1:
+
+<img src="https://jorgeponto.github.io/a11y/img/8a.png" alt="" width="100%">
+Figura 8.1a: Desativar as folhas de estilo 
+
+1. Entra na página na qual pretendes efetuar a análise
+2. Chama a Barra de ferramentas "Web Developer Toolbar" (1), seleciona a opção CSS (2) e a subopção "Disable All Styles" (3)
+3. Verifica se todos os elementos HTML ficam alinhados à esquerda.
+
+Se a condição 3 for verdadeira então a página vai ao encontro do requisito 8.1
+
+De forma similar pode verificar a ordem (8.2), a semântica (8.3) e se, há informação que é visível quando a CSS está ativa e que agora não aparece (8.4).
+
+Nota (ainda em aberto): Para análise das tabelas layout (8.5) as experiências com a Web Developer Toolbar não se revelou simples, uma vez que ela trata tabelas de dados e tabelas layout da mesma forma.
+
 ### Ferramentas de validação
 
 Para a análise da Estrutura da página recomendamos que instale no seu navegador Web a <em lang="en">Web Developer Toolbar</em>: 
