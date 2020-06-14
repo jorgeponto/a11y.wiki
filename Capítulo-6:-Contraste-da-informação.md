@@ -12,9 +12,10 @@ conteúdo do capítulo:
 
 ## Introdução
 
-A cor apresenta-se nas WCAG 2.1 com duas funções essenciais: 
-- (a) como parâmetro determinante da legibilidade da informação visual e;
-- (b) ela própria, a cor, como forma de transmissão de informação.
+A cor apresenta-se nas WCAG 2.1 com duas funções essenciais:
+
+a. como parâmetro determinante da legibilidade da informação visual e;
+b. ela própria, a cor, como forma de transmissão de informação.
 
 Começando pela última função, a qual não será alvo de detalhe no presente capítulo, cabem na transmissão de informação, situações como: 
 
@@ -39,36 +40,7 @@ A cor é um fator determinante para quem usa a visão para ler informação escr
 
 Embora o problema da perceção da cor afete muito mais pessoas que as pessoas com daltonismo, é vulgar ligarmos a dificuldade de perceção das cores ao daltonismo.  O daltonismo é a incapacidade ou diminuição da capacidade de ver a cor ou perceber as diferenças de cor em condições normais de iluminação. Sabe-se inclusivamente que o daltonismo afeta mais homens que mulheres - cerca de 8% dos homens e 0,5% das mulheres com ascendência na Europa do Norte têm a forma mais comum de daltonismo: o daltonismo vermelho-verde.
 
-[imagem vermelho-verde forte]
-Figura: construída na aplicação Contrast Checker
-
-Na aplicação Contrast Checker há um parâmetro que permite calcular a diferença de contraste existente entre as cores. Visualmente a aplicação dispõe também de um botão que permite “simular” a visão de uma pessoa daltónica. Ao pressionarmos nesse botão obtemos a imagem abaixo - é visível que a letra vermelha sobre o fundo verde ficou sem contraste e que se apresenta tudo a preto.
-
-[imagem vermelho-verde claro]
-Figura: “simulação” da visão de um daltónico da imagem da figura anterior.
-
-Em termos funcionais, a distorção de cores provocada pela ausência total ou parcial da cor vermelha ou da cor verde (daltonismo vermelho-verde) resulta em:
-
-- protanomalia (ausência parcial do vermelho): o vermelho, o laranja e o amarelo surgem esverdeados e menos brilhantes;
-- protanopia (ausência total do vermelho): o vermelho apresenta-se preto; alguns tipos de laranja, amarelo e verde, apresentam-se todos em tons amarelos;
-- deuteranomalia (ausência parcial do verde): o amarelo e o verde apresentam-se avermelhados e torna-se difícil distinguir o violeta do azul.
-- deuteranopia (ausência total do verde): tendem a ver os vermelhos como amarelos torrados e os verdes como beges. 
-
-Há muito que os investigadores sabem que a visão das cores se deteriora à medida que as pessoas envelhecem. As lentes dos seus olhos, nomeadamente o cristalino e a córnea, tornam-se amareladas, causando-lhes uma visão como se estivessem a usar uns filtros amarelos, dificultando-lhes a chamada visão "azul-amarela" e mesmo “verde-amarela”, impedindo-os em certas situações de distinguir azul de roxo e amarelo de verde. Os problemas são especialmente evidentes quando se usam cores com tons claros, pouco saturados.
-
-Em termos funcionais a distorção de cores provocada pela ausência total ou parcial da cor azul ou da cor amarela (daltonismo amarelo-azul) resulta em:
-
-- Tritanomalia (parcial azul): o azul apresenta-se esverdeado e pode ser difícil distinguir o amarelo e o vermelho do cor-de-rosa;
-- Tritanopia (total azul): o azul apresenta-se verde e o amarelo aparece violeta ou cinzento claro.
-
-Já no caso do daltonismo vermelho-verde:
-
-- protanomalia (parcial vermelho): o vermelho, o laranja e o amarelo surgem esverdeados e menos brilhantes;
-- protanopia (total vermelho): o vermelho apresenta-se preto; alguns tipos de laranja, amarelo e verde, apresentam-se todos em amarelo;
-- deuteranomalia (parcial verde): o amarelo e o verde apresentam-se avermelhados e torna-se difícil distinguir o violeta do azul.
-- deuteranopia (total verde): tendem a ver os vermelhos como amarelos torrados e os verdes como beges. 
-
-A cegueira completa às cores, ou monocromacia, impede as pessoas de terem uma perceção das cores e a acuidade visual está, geralmente, também afetada. Ela consiste na ausência não de uma das três cores mas sim de duas das três, o que provoca uma visão monocromática vermelha, verde ou azul e uma sensibilidade extrema ao brilho.
+No requisito relativo ao contraste compilamos 3 propriedades: tamanho da letra, se a letra está ou não em negrito e, por fim, determinamos o rácio de cor entre a cor da letra e a cor do plano sobre a qual ela se apresenta. A determinação do rácio de contraste nem sempre é fácil de obter com ferramentas automáticas. É por isso que deixamos algumas ferramentas que podem ser usadas manualmente. No essencial temos dois limiares de contraste: 4.5 para 1 para letra normal e 3 para 1 para o caso da letra grande com letra em negrito.
 
 ## Requisitos WCAG 2.1 'AA' aplicáveis
 
@@ -165,7 +137,7 @@ O Inspetor do Google Chrome permite analisar os contrastes dos vários elementos
 - [Color Contrast Checker](https://contrastchecker.com). Permite submeter printscreen de excertos de páginas para determinar os respetivos contrastes.
 - [Color Contrast Ratio Calculator](http://www.msfw.com/Services/ContrastRatioCalculator).
 
-## Checklist
+## Checklist "10 aspetos críticos de acessibilidade funcional"
 
 <table>
 <caption>Lista de verificação para contraste de informação</caption>
