@@ -74,8 +74,8 @@ A cegueira completa às cores, ou monocromacia, impede as pessoas de terem uma p
 
 Simplificando a informação disponibilizada pelas WCAG 2.1, há, no essencial, duas situações a ter em conta:
 
-- situação A: texto em tamanho normal, ou seja inferior a 18 pontos ou se estiver em negrito inferior a 14 pontos;
-- situação B: texto em tamanho grande, ou seja se tiver pelo menos 18 pontos ou se estiver em negrito pelo menos 14 pontos.
+- situação A: texto em tamanho normal, isto é inferior a 18 pontos ou inferior a 14pt, se em negrito;
+- situação B: texto em tamanho grande, isto é superior a 18 pontos ou superior a 14pt, se em negrito;
 
 Assim:
 - para a situação A, o rácio de contraste para o texto é de 4,5:1 (4.5 para 1).
@@ -127,30 +127,39 @@ Por último, a técnica G174 das Técnicas para as WCAG 2.0 abre uma possibilida
 
 ### Procedimento de teste
 
-1. Verifique o tamanho e a cor da letra
-2. Verifique a cor de fundo sobre o qual a letra se sobrepõe
-3. Se a letra tiver um tamanho normal (inferior a 18pt) e um rácio de contraste superior a 4.5:1
-5. Se a letra estiver em negrito tiver um tamanho normal (inferior a 14pt) e um rácio de contraste superior a 
-4. Se o tamanho da lé inferior a 14pt e a letra se encontra em negrito e o rácio é 
-4. Se o tamanho da letra é e o rácio da cor da letra e do fundo é superior a 3:1 (3 para 1)
+Determine:
 
-- situação A: texto em tamanho normal, ou seja inferior a 18 pontos ou se estiver em negrito inferior a 14 pontos;
-- situação B: texto em tamanho grande, ou seja se tiver pelo menos 18 pontos ou se estiver em negrito pelo menos 14 pontos.
+1. O tamanho da letra
+2. Verifique se a letra está em negrito
+3. Calcule o contraste da letra com o seu fundo
 
+Os 3 procedimentos anteriores levam-no a cair numa das 3 situações abaixo.
 
-A avaliação do contraste consiste em determinar a cor do primeiro plano e a cor do plano de fundo. No caso do texto, significa determinar a cor do texto e a cor da superfície sobre a qual o texto se apresenta.
+Situação A: Letra normal
 
-Em muitos casos a cor do texto (`color`) e a cor de fundo (`background-color`) encontram-se afixadas no código da página - geralmente na CSS (nas folhas de estilo em cascata). Quando tal acontece, ferramentas como o WAVE ou o ColorZilla conseguem determinar as cores usadas e inclusivamente calculam os rácios de contraste - basta colocar o endereço da página da qual se pretende obter os rácios de contraste e analisar os valores.
+1. O texto tem um tamanho normal (i.e. inferior a 18pt)
+2. O nível de contraste da letra com o seu plano de fundo é superior a 4.5:1
 
-Noutros casos, tal não é possível, e neste caso, uma das ferramentas que podemos usar é o Contrast Checker. Podemos "recortar um pedaço da página" de onde pretendemos efetuar o cálculo e com a imagem criada submetê-la à ferramenta Contrast Checker. O Contract Checker é uma das únicas ferramentas que analisa as cores existentes numa imagem e que forneçe a paleta de cores encontrada. Podemos depois selecionar a cor de fundo e a cor de texto e o Contrast Checker faz o resto.
+Se 1 e 2 forem verdadeiros então cumpre o requisito.
 
----- imagem preto no branco ---- contraste 21/1
+Situação B: Letra em negrito
 
---- imagem cinzento claro no branco ---- contraste inferior a 4,5:1
+1. O texto está em negrito
+2. O texto tem um tamanho superior a 14pt
+3. O nível de contraste da letra com o seu plano de fundo é superior a 3:1
 
-(...)
+Se 1, 2 e 3 se verificarem então cumpre o requisito.
+
+Situação C: Letra grande
+
+1. O texto tem um tamanho grande (i.e. superior ou igual a 18pt)
+2. O nível de contraste da letra com o seu plano de fundo é superior a 3:1
+
+Se 1 e 2 forem verdadeiros então cumpre o requisito.
 
 ### Ferramentas de validação
+
+O Inspetor do Google Chrome permite analisar os contrastes dos vários elementos de uma página.
 
 - [Color Contrast Analyzer](https://developer.paciellogroup.com/resources/contrastanalyser/) | para instalar em macOS ou Windows. Desenvolvido pelo Paciello Group.
 - [Color Contrast Checker](https://contrastchecker.com). Permite submeter printscreen de excertos de páginas para determinar os respetivos contrastes.
