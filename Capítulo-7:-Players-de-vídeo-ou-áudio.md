@@ -71,6 +71,7 @@ Recordamos que estas técnicas não são abrangentes ou definitivas. Fica de for
 Vamos dividir o procedimento de teste em duas partes distintas: (a) acesso via teclado; (b) existência de legendas e/ou transcrição alternativa do áudio em texto.
 
 (a) Para verificar se os botões estão acessíveis via teclado:
+
 <img src="https://github.com/jorgeponto/a11y/blob/master/img/7a.png" alt="">
 
 1. Se tem rato, deixe-o de lado e use as teclas TAB e SHIFT-TAB do seu navegador Web para navegar para a frente e para trás por entre os botões de controlo.
@@ -82,6 +83,7 @@ Se as condições 2, 3 e 4 se verificarem então é porque o playser cumpre o po
 
 
 (b) Para verificar as legendas e a transcrição em texto
+
 <img src="https://github.com/jorgeponto/a11y/blob/master/img/7b.png?raw=true" alt="">
 
 1. Verifique se o seu player dispõe do botão "CC" (p.e. Youtube e Vimeo, são plataformas que contém este botão). 
