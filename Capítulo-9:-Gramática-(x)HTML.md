@@ -4,7 +4,7 @@ conteúdo do capítulo:
 
 - [Introdução](#Introdução)
 - [Racional do ponto de verificação](#racional-do-ponto-de-verificação)
-- [Requisitos WCAG 2.1 aplicáveis](#requisitos-wcag-21-aplicáveis)
+- [Requisitos WCAG 2.1 'AA' aplicáveis](#requisitos-wcag-21-aa-aplicáveis)
 - [Avaliação do requisito constante na Checklist "10 aspetos críticos de acessibilidade funcional"](#avaliação-do-requisito-constante-na-checklist-10-aspetos-cr%C3%ADticos-de-acessibilidade-funcional)
   - [Procedimento de teste](#Procedimento-de-teste)
   - [Ferramentas de validação](#ferramentas-de-validação)
@@ -18,7 +18,7 @@ No presente capítulo apenas abordamos a validação de páginas que se apresent
 
 A existência de erros provoca, não raras as vezes, problemas difíceis de determinar. Qual o real impacto de um erro HTML na apresentação da informação num navegador Web ou num leitor de ecrã? Mesmo erros, aparentemente simples, como o fechar incorreto de uma tag de HTML pode ter um impacto significativo. É bom saber que os navegadores Web fazem limpeza de código antes de apresentarem a página ao utilizador e que cada fabricante usa os seus próprios algoritmos para o fazer. Isto justifica, em parte, as diferenças de apresentação de navegador para navegador. Por favor, não se refugie na expressão muito propalada pelos fornecedores, nomeadamente de gestores de conteúdos, "não, não seguimos o padrão HTML mas isso não tem impacto". Se há uma gramática de programação a seguir, siga-se a gramática! É assim na língua portuguesa, deverá ser assim na linguagem HTML.
 
-## Requisitos WCAG 2.1 aplicáveis
+## Requisitos WCAG 2.1 'AA' aplicáveis
 
 A escrita correta em conformidade para com as especificações correspondentes à versão de (x)HTML (`<!Doctype>`) contribui para que os conteúdos se apresentem mais robustos (i.e. mais interoperáveis com os diferentes dispositivos e softwares de visualização e leitura). O 4º princípio das WCAG 2.1 tem precisamente o título de *robusto*.
 
