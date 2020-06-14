@@ -70,7 +70,7 @@ Já no caso do daltonismo vermelho-verde:
 
 A cegueira completa às cores, ou monocromacia, impede as pessoas de terem uma perceção das cores e a acuidade visual está, geralmente, também afetada. Ela consiste na ausência não de uma das três cores mas sim de duas das três, o que provoca uma visão monocromática vermelha, verde ou azul e uma sensibilidade extrema ao brilho.
 
-## Requisitos a cumprir
+## Requisitos WCAG 2.1 'AA' aplicáveis
 
 Simplificando a informação disponibilizada pelas WCAG 2.1, há, no essencial, duas situações a ter em conta:
 
