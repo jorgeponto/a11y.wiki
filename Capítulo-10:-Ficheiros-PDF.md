@@ -4,7 +4,7 @@ conteúdo do capítulo:
 
 - [Introdução](#Introdução)
 - [Racional do ponto de verificação](#racional-do-ponto-de-verificação)
-- [Requisitos WCAG 2.1 aplicáveis](#requisitos-wcag-21-aplicáveis)
+- [Requisitos WCAG 2.1 'AA' aplicáveis](#requisitos-wcag-21-aa-aplicáveis)
 - [Avaliação do requisito constante na Checklist "10 aspetos críticos de acessibilidade funcional"](#avaliação-do-requisito-constante-na-checklist-10-aspetos-cr%C3%ADticos-de-acessibilidade-funcional)
   - [Procedimento de teste](#Procedimento-de-teste)
   - [Ferramentas de validação](#ferramentas-de-validação)
@@ -18,7 +18,7 @@ Criado em 1993, o PDF é o formato mais utilizado em todo o mundo. De acordo com
 
 A preservação do texto, da imagem e da estrutura do documento são 3 aspetos essenciais para a sua acessibilidade. Sempre que possível deve garantir que estes 3 elementos são manuseáveis pelas diferentes tecnologias, nomeadamente as tecnologias de apoio usadas por pessoas com deficiência no acesso à informação digital. Na <em lang="en">checklist</em> dos 10 aspetos críticos, optámos por, no mínimo, verificar a preservação e a garantia da acessibilidade de um destes elementos: o texto.  
 
-## Requisitos WCAG 2.1 aplicáveis
+## Requisitos WCAG 2.1 'AA' aplicáveis
 
 As Diretrizes de Acessibilidade para Conteúdo Web (WCAG 2.1) aplicam-se a qualquer tipo de tecnologia de edição de conteúdos digitais, mesmo que não sejam tecnologias desenvolvidas pelo W3C. É o caso do PDF da Adobe.
 
