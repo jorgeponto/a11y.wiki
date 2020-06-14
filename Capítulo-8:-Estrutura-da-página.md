@@ -4,7 +4,7 @@ conteúdo do capítulo:
 
 - [Introdução](#Introdução)
 - [Racional do ponto de verificação](#racional-do-ponto-de-verificação)
-- [Requisitos WCAG 2.1 aplicáveis](#requisitos-wcag-21-aplicáveis)
+- [Requisitos WCAG 2.1 'AA' aplicáveis](#requisitos-wcag-21-aa-aplicáveis)
 - [Avaliação do requisito constante na Checklist "10 aspetos críticos de acessibilidade funcional"](#avaliação-do-requisito-constante-na-checklist-10-aspetos-cr%C3%ADticos-de-acessibilidade-funcional)
   - [Procedimento de teste](#Procedimento-de-teste)
   - [Ferramentas de validação](#ferramentas-de-validação)
@@ -51,7 +51,9 @@ O 4º aspeto a analisar (8.4) apresenta um aspeto que é mais recente no uso das
 
 Por último, este ponto de verificação contempla a análise da existência de tabelas layout (8.5). Não é que as mesmas sejam determinantemente proíbidas mas recomenda-se a não usar o elemento de HTML `<table>` para efeitos de tabelas layout de páginas.
 
-## Requisitos WCAG 2.1 aplicáveis
+## Requisitos WCAG 2.1 'AA' aplicáveis
+
+(a ver)
 
 ## Avaliação do requisito constante na Checklist "10 aspetos críticos de acessibilidade funcional"
 
