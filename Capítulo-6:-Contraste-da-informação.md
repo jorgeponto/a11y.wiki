@@ -31,7 +31,7 @@ O uso de legendas de texto com cores que correspondem às cores apresentadas num
 
 De acordo com o critério de sucesso 1.4.1 - Utilização da cor, um critério de nível A das WCAG 2.1, em ambos os exemplos anteriores, a solução passa por usar uma outra forma, também ela visual, alternativa à cor, para transmissão da informação. No primeiro exemplo, poderá ser um asterisco. No caso do gráfico pode ser um traço que liga a legenda à representação gráfica. 
 
-Mas neste capítulo vamos-nos dedicar à cor enquanto parâmetro que afeta a legibilidade da informação. Tentaremos responder a perguntas como: porque devo ter atenção às cores da letra e do fundo? Quais são os contraste mínimos que devo respeitar? Quais são os requisitos que devo respeitar? Como posso medir se a cor da letra que escolhi é suficientemente contrastante com o fundo que estou a usar?
+Mas neste capítulo vamos dedicar-nos à cor enquanto parâmetro que afeta a legibilidade da informação. Tentaremos responder a perguntas como: porque devo ter atenção às cores da letra e do fundo? Quais são os contrastes mínimos que devo respeitar? Quais são os requisitos que devo respeitar? Como posso medir se a cor da letra que escolhi é suficientemente contrastante com o fundo que estou a usar?
 
 ## Racional do ponto de verificação
 
