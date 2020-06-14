@@ -148,15 +148,27 @@ O Inspetor do Google Chrome permite analisar os contrastes dos vários elementos
   <th><abbr title="não aplicável">n.a</abbr></th>
  </tr>
  <tr>
-  <td>a) para texto com tamanho normal, o rácio de contraste entre a cor do texto e a cor de fundo é superior a 4,5:1?</td>
+  <td>6.1 No corpo de um documento, o rácio de contraste entre a cor do texto normal (menor que 18 pontos ou menor que 14 pontos negrito) e a cor do fundo é superior a 4,5:1</td>
   <td></td>
   <td></td>
   <td></td>
  </tr>
  <tr>
-  <td>b) para texto com tamanho grande, o rácio de contraste entre a cor do texto e a cor de fundo é superior a 3:1?</td>
+  <td colspan="4">
+   <img width="100" alt="" src="https://selo.usabilidade.gov.pt/img/selos/prata/Prata_acessibilidade_6_Contrastes/01_contraste.svg">
+   <p>Deve assegurar-se no corpo do documento que o rácio de contraste entre a cor do texto e a cor de fundo é, no mínimo, de 4,5:1, de forma a assegurar a sua legibilidade para utilizadores com deficiências da visão.</p></td>
+ </tr>
+ <tr>
+  <td>6.2 O rácio de contraste entre a cor do texto de tamanho grande (maior ou igual que 18 pontos ou maior ou igual que 14 pontos negrito) e a cor do fundo é superior a 3:1</td>
   <td></td>
   <td></td>
   <td></td>
  </tr>
+ <tr>
+  <td colspan="4">
+   <img width="100" alt="" src="https://selo.usabilidade.gov.pt/img/selos/prata/Prata_acessibilidade_6_Contrastes/02_contraste.svg">
+   <p>Os textos de tamanho superior a 18 pontos, ou os textos de tamanho superior a 14 pontos mas a negrito, devem assegurar um rácio de contraste mínimo de 3:1 entre a cor do texto e a cor do fundo.</p>
+  </td>
+ </tr>
 </table>
+
