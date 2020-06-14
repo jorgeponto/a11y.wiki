@@ -123,13 +123,24 @@ A apresentação visual do texto e das imagens de texto tem, pelo menos, um rác
 
 Por último, a técnica G174 das Técnicas para as WCAG 2.0 abre uma possibilidade relevante para o cumprimento destes critérios: a disponibilização na página não conforme de um controlo com um rácio de contraste suficiente que permita aos utilizadores mudar para uma apresentação da mesma página que faça uso de rácios de contraste suficientes.
 
-## Avaliação
+## Avaliação do requisito constante na Checklist "10 aspetos críticos de acessibilidade funcional"
 
 ### Procedimento de teste
 
+1. Verifique o tamanho e a cor da letra
+2. Verifique a cor de fundo sobre o qual a letra se sobrepõe
+3. Se a letra tiver um tamanho normal (inferior a 18pt) e um rácio de contraste superior a 4.5:1
+5. Se a letra estiver em negrito tiver um tamanho normal (inferior a 14pt) e um rácio de contraste superior a 
+4. Se o tamanho da lé inferior a 14pt e a letra se encontra em negrito e o rácio é 
+4. Se o tamanho da letra é e o rácio da cor da letra e do fundo é superior a 3:1 (3 para 1)
+
+- situação A: texto em tamanho normal, ou seja inferior a 18 pontos ou se estiver em negrito inferior a 14 pontos;
+- situação B: texto em tamanho grande, ou seja se tiver pelo menos 18 pontos ou se estiver em negrito pelo menos 14 pontos.
+
+
 A avaliação do contraste consiste em determinar a cor do primeiro plano e a cor do plano de fundo. No caso do texto, significa determinar a cor do texto e a cor da superfície sobre a qual o texto se apresenta.
 
-Em muitos casos a cor do texto (`color`) e a cor de fundo (`background-color`) encontram-se afixadas no código da página - geralmente na CSS (nas folhas de estilo em cascata). Quando tal acontece, ferramentas como o WAVE ou o ColorZilla conseguem determinar as cores usadas e inclusivamente calcularem os rácios de contraste - basta colocar o endereço da página da qual se pretende obter os rácios de contraste e analisar os valores.
+Em muitos casos a cor do texto (`color`) e a cor de fundo (`background-color`) encontram-se afixadas no código da página - geralmente na CSS (nas folhas de estilo em cascata). Quando tal acontece, ferramentas como o WAVE ou o ColorZilla conseguem determinar as cores usadas e inclusivamente calculam os rácios de contraste - basta colocar o endereço da página da qual se pretende obter os rácios de contraste e analisar os valores.
 
 Noutros casos, tal não é possível, e neste caso, uma das ferramentas que podemos usar é o Contrast Checker. Podemos "recortar um pedaço da página" de onde pretendemos efetuar o cálculo e com a imagem criada submetê-la à ferramenta Contrast Checker. O Contract Checker é uma das únicas ferramentas que analisa as cores existentes numa imagem e que forneçe a paleta de cores encontrada. Podemos depois selecionar a cor de fundo e a cor de texto e o Contrast Checker faz o resto.
 
@@ -141,16 +152,9 @@ Noutros casos, tal não é possível, e neste caso, uma das ferramentas que pode
 
 ### Ferramentas de validação
 
-- Contrast Checker:<br>
-https://contrastchecker.com
-- Color Contrast Ratio Calculator:<br>
-http://www.msfw.com/Services/ContrastRatioCalculator
-- Color Contrast Checker da WebAIM:<br>
-https://webaim.org/resources/contrastchecker/
-- ColorZilla para Firefox<br>
-http://www.colorzilla.com/firefox/ 
-- WAVE<br>
-http://wave.webaim.org 
+- [Color Contrast Analyzer](https://developer.paciellogroup.com/resources/contrastanalyser/) | para instalar em macOS ou Windows. Desenvolvido pelo Paciello Group.
+- [Color Contrast Checker](https://contrastchecker.com). Permite submeter printscreen de excertos de páginas para determinar os respetivos contrastes.
+- [Color Contrast Ratio Calculator](http://www.msfw.com/Services/ContrastRatioCalculator).
 
 ## Checklist
 
