@@ -54,11 +54,11 @@ A forma ideal de disponibilizar a áudiodescrição, à semelhança do que suced
 
 No caso dos leitores multimédia selecionámos duas práticas. São os botões de controlo do player acessíveis via teclado? Está o vídeo ou o áudio disponível com legenda fechada ou uma transcrição alternativa em texto?
 
-A primeira técnica serve utilizadores de leitores de ecrã (usados por pessoas cegas) mas também utilizadores que usem dispositivos apontadores (rato, controlo do ponteiro do rato com o olhar, etc) ou dispositivos com seleção por varrimento (utilizadores que usem manipulos controlados com um qualquer movimento controlado do corpo, por sopro, etc).
+A primeira técnica serve utilizadores de leitores de ecrã (usados por pessoas cegas) mas também utilizadores que usam dispositivos apontadores (rato, controlo do ponteiro do rato com o olhar, etc) ou dispositivos com seleção por varrimento (utilizadores que usam manipulos controlados com um qualquer movimento voluntário do corpo, por sopro, etc).
 
-Já a segunda técnica vai ao encontro das pessoas que, por qualquer razão, não consigam ouvir a pista de áudio, só áudio como é o caso de um podcast ou a pista de áudio de um vídeo. Esta técnica vai ao encontro de pessoas surdas mas também pode servir utilizadores que estejam, por exemplo, a ver um vídeo num lugar ruidoso ou num espaço público que esteja a passar vídeo sem áudio.
+Já a segunda técnica vai ao encontro das pessoas que, por qualquer razão, não consigam ouvir a pista de áudio, só áudio como é o caso de um podcast ou a pista de áudio de um vídeo. Esta técnica vai ao encontro de pessoas surdas mas também pode servir utilizadores que estejam, por exemplo, a ver um vídeo num lugar ruidoso ou num espaço público que esteja a passar vídeo sem áudio. *É de notar que o tipo de legenda que aqui se pretende verificar é a que é especificamente concebida para pessoas surdas, na assunção descrita na introdução deste capítulo - quer isto dizer que não basta verificar se o vídeo tem legendas; é preciso que a legenda responda aos requisitos mencionados para servir pessoas surdas.
 
-Recordamos que estas técnicas não são abrangentes ou definitivas. Fica de fora deste ponto de verificação técnicas como a audiodescrição, indispensável para que pessoas cegas possam acompanhar a mensagem de um vídeo que, por exemplo, passe toda a mensagem visualmente. Embora não esteja aqui, aconselhamos vivamente a equação da sua utilização. Também não se encontra aqui o uso de Língua Gestual Portuguesa (LGP) mas ela é igualmente recomendada.
+Recordamos que estas técnicas não são abrangentes ou definitivas. Fica de fora deste ponto de verificação técnicas como a audiodescrição ou a Língua Gestual Portuguesa (LGP). Ambas as técnicas são recomendadas e cabem naquilo que compõem os requisitos das WCAG 2.1 nível 'AA'.
 
 ## Requisitos WCAG 2.1 'AA' aplicáveis
 
