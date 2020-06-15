@@ -117,7 +117,7 @@ Se 1 e 2 forem verdadeiros então cumpre o requisito.
 Situação B: Letra em negrito
 
 1. O texto está em negrito
-2. O texto tem um tamanho superior a 14pt
+2. O texto tem um tamanho superior ou igual a 14pt
 3. O nível de contraste da letra com o seu plano de fundo é superior a 3:1
 
 Se 1, 2 e 3 se verificarem então cumpre o requisito.
