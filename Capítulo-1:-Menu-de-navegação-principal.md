@@ -1,4 +1,4 @@
-**NOTA IMPORTANTE:** se chegou aqui, veja o conteúdo desta página, não aqui, mas aqui: [1. Menu de navegação principal](https://github.com/jorgeponto/a11y/menu.html). Estou a completar e a reescrever aí os conteúdos. <em lang="en">Sorry about it! :)</em>
+**NOTA IMPORTANTE:** se chegou aqui, veja o conteúdo desta página, não aqui, mas aqui: [1. Menu de navegação principal](https://jorgeponto.github.io/a11y/menu.html). Estou a completar e a reescrever aí os conteúdos. <em lang="en">Sorry about it! :)</em>
 
 voltar ao [sumário](https://github.com/jorgeponto/a11y/wiki/)
 
